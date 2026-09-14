@@ -1,0 +1,11 @@
+*.md text eol=lf
+*.py text eol=lf
+*.ps1 text eol=lf
+*.json text eol=lf
+*.mjs text eol=lf
+*.yml text eol=lf
+*.txt text eol=lf
+transcription/*.txt -text
+*.pptx binary
+*.jpg binary
+*.png binary

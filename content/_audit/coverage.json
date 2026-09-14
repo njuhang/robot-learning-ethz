@@ -1,0 +1,6497 @@
+{
+  "1": {
+    "exists": true,
+    "source_unchanged": true,
+    "source_segments": 107,
+    "retained_segments": 106,
+    "omitted_segments": 1,
+    "missing": [],
+    "extra": [],
+    "duplicated": [],
+    "chars": 12255,
+    "replacement_characters": 0,
+    "math_blocks_even": true,
+    "coverage": [
+      {
+        "timestamp": "00:00",
+        "line": 7,
+        "section": "00:00｜课程背景、教师与课程目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "00:34",
+        "line": 7,
+        "section": "00:00｜课程背景、教师与课程目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "00:59",
+        "line": 7,
+        "section": "00:00｜课程背景、教师与课程目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "01:19",
+        "line": 7,
+        "section": "00:00｜课程背景、教师与课程目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "01:57",
+        "line": 12,
+        "status": "omitted",
+        "reason": "交接致谢、音量确认及天气寒暄，无新增课程信息"
+      },
+      {
+        "timestamp": "02:26",
+        "line": 13,
+        "section": "00:00｜课程背景、教师与课程目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "03:04",
+        "line": 13,
+        "section": "00:00｜课程背景、教师与课程目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "03:31",
+        "line": 13,
+        "section": "00:00｜课程背景、教师与课程目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "04:07",
+        "line": 18,
+        "section": "00:00｜课程背景、教师与课程目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "04:38",
+        "line": 18,
+        "section": "00:00｜课程背景、教师与课程目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "05:11",
+        "line": 18,
+        "section": "00:00｜课程背景、教师与课程目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "06:01",
+        "line": 23,
+        "section": "00:00｜课程背景、教师与课程目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "06:47",
+        "line": 23,
+        "section": "00:00｜课程背景、教师与课程目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "07:27",
+        "line": 23,
+        "section": "00:00｜课程背景、教师与课程目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "07:59",
+        "line": 23,
+        "section": "00:00｜课程背景、教师与课程目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "08:28",
+        "line": 32,
+        "section": "08:28｜教学形式、作业与成绩构成",
+        "status": "retained"
+      },
+      {
+        "timestamp": "09:01",
+        "line": 32,
+        "section": "08:28｜教学形式、作业与成绩构成",
+        "status": "retained"
+      },
+      {
+        "timestamp": "09:40",
+        "line": 32,
+        "section": "08:28｜教学形式、作业与成绩构成",
+        "status": "retained"
+      },
+      {
+        "timestamp": "10:11",
+        "line": 37,
+        "section": "08:28｜教学形式、作业与成绩构成",
+        "status": "retained"
+      },
+      {
+        "timestamp": "10:58",
+        "line": 37,
+        "section": "08:28｜教学形式、作业与成绩构成",
+        "status": "retained"
+      },
+      {
+        "timestamp": "11:48",
+        "line": 37,
+        "section": "08:28｜教学形式、作业与成绩构成",
+        "status": "retained"
+      },
+      {
+        "timestamp": "12:11",
+        "line": 37,
+        "section": "08:28｜教学形式、作业与成绩构成",
+        "status": "retained"
+      },
+      {
+        "timestamp": "12:52",
+        "line": 48,
+        "section": "08:28｜教学形式、作业与成绩构成",
+        "status": "retained"
+      },
+      {
+        "timestamp": "13:25",
+        "line": 48,
+        "section": "08:28｜教学形式、作业与成绩构成",
+        "status": "retained"
+      },
+      {
+        "timestamp": "14:13",
+        "line": 48,
+        "section": "08:28｜教学形式、作业与成绩构成",
+        "status": "retained"
+      },
+      {
+        "timestamp": "14:57",
+        "line": 53,
+        "section": "08:28｜教学形式、作业与成绩构成",
+        "status": "retained"
+      },
+      {
+        "timestamp": "15:46",
+        "line": 53,
+        "section": "08:28｜教学形式、作业与成绩构成",
+        "status": "retained"
+      },
+      {
+        "timestamp": "16:43",
+        "line": 64,
+        "section": "16:43｜课堂问答：算力、论文分组与机器人项目",
+        "status": "retained"
+      },
+      {
+        "timestamp": "17:37",
+        "line": 64,
+        "section": "16:43｜课堂问答：算力、论文分组与机器人项目",
+        "status": "retained"
+      },
+      {
+        "timestamp": "18:07",
+        "line": 69,
+        "section": "16:43｜课堂问答：算力、论文分组与机器人项目",
+        "status": "retained"
+      },
+      {
+        "timestamp": "18:29",
+        "line": 69,
+        "section": "16:43｜课堂问答：算力、论文分组与机器人项目",
+        "status": "retained"
+      },
+      {
+        "timestamp": "19:14",
+        "line": 78,
+        "section": "16:43｜课堂问答：算力、论文分组与机器人项目",
+        "status": "retained"
+      },
+      {
+        "timestamp": "20:00",
+        "line": 78,
+        "section": "16:43｜课堂问答：算力、论文分组与机器人项目",
+        "status": "retained"
+      },
+      {
+        "timestamp": "20:39",
+        "line": 83,
+        "section": "16:43｜课堂问答：算力、论文分组与机器人项目",
+        "status": "retained"
+      },
+      {
+        "timestamp": "21:12",
+        "line": 83,
+        "section": "16:43｜课堂问答：算力、论文分组与机器人项目",
+        "status": "retained"
+      },
+      {
+        "timestamp": "21:41",
+        "line": 90,
+        "section": "16:43｜课堂问答：算力、论文分组与机器人项目",
+        "status": "retained"
+      },
+      {
+        "timestamp": "22:00",
+        "line": 90,
+        "section": "16:43｜课堂问答：算力、论文分组与机器人项目",
+        "status": "retained"
+      },
+      {
+        "timestamp": "22:21",
+        "line": 90,
+        "section": "16:43｜课堂问答：算力、论文分组与机器人项目",
+        "status": "retained"
+      },
+      {
+        "timestamp": "22:51",
+        "line": 97,
+        "section": "22:51｜从科幻想象到机器人的现实价值",
+        "status": "retained"
+      },
+      {
+        "timestamp": "23:37",
+        "line": 97,
+        "section": "22:51｜从科幻想象到机器人的现实价值",
+        "status": "retained"
+      },
+      {
+        "timestamp": "24:24",
+        "line": 97,
+        "section": "22:51｜从科幻想象到机器人的现实价值",
+        "status": "retained"
+      },
+      {
+        "timestamp": "25:12",
+        "line": 104,
+        "section": "22:51｜从科幻想象到机器人的现实价值",
+        "status": "retained"
+      },
+      {
+        "timestamp": "25:44",
+        "line": 104,
+        "section": "22:51｜从科幻想象到机器人的现实价值",
+        "status": "retained"
+      },
+      {
+        "timestamp": "26:27",
+        "line": 111,
+        "section": "26:27｜Shakey 与“感知—规划—行动”的传统",
+        "status": "retained"
+      },
+      {
+        "timestamp": "27:01",
+        "line": 111,
+        "section": "26:27｜Shakey 与“感知—规划—行动”的传统",
+        "status": "retained"
+      },
+      {
+        "timestamp": "27:23",
+        "line": 111,
+        "section": "26:27｜Shakey 与“感知—规划—行动”的传统",
+        "status": "retained"
+      },
+      {
+        "timestamp": "27:49",
+        "line": 111,
+        "section": "26:27｜Shakey 与“感知—规划—行动”的传统",
+        "status": "retained"
+      },
+      {
+        "timestamp": "28:18",
+        "line": 120,
+        "section": "26:27｜Shakey 与“感知—规划—行动”的传统",
+        "status": "retained"
+      },
+      {
+        "timestamp": "28:46",
+        "line": 120,
+        "section": "26:27｜Shakey 与“感知—规划—行动”的传统",
+        "status": "retained"
+      },
+      {
+        "timestamp": "29:36",
+        "line": 125,
+        "section": "26:27｜Shakey 与“感知—规划—行动”的传统",
+        "status": "retained"
+      },
+      {
+        "timestamp": "30:08",
+        "line": 125,
+        "section": "26:27｜Shakey 与“感知—规划—行动”的传统",
+        "status": "retained"
+      },
+      {
+        "timestamp": "30:56",
+        "line": 125,
+        "section": "26:27｜Shakey 与“感知—规划—行动”的传统",
+        "status": "retained"
+      },
+      {
+        "timestamp": "31:24",
+        "line": 134,
+        "section": "31:24｜状态估计的脆弱性与莫拉维克悖论",
+        "status": "retained"
+      },
+      {
+        "timestamp": "32:01",
+        "line": 134,
+        "section": "31:24｜状态估计的脆弱性与莫拉维克悖论",
+        "status": "retained"
+      },
+      {
+        "timestamp": "32:41",
+        "line": 134,
+        "section": "31:24｜状态估计的脆弱性与莫拉维克悖论",
+        "status": "retained"
+      },
+      {
+        "timestamp": "33:28",
+        "line": 139,
+        "section": "31:24｜状态估计的脆弱性与莫拉维克悖论",
+        "status": "retained"
+      },
+      {
+        "timestamp": "34:06",
+        "line": 139,
+        "section": "31:24｜状态估计的脆弱性与莫拉维克悖论",
+        "status": "retained"
+      },
+      {
+        "timestamp": "34:47",
+        "line": 146,
+        "section": "31:24｜状态估计的脆弱性与莫拉维克悖论",
+        "status": "retained"
+      },
+      {
+        "timestamp": "35:19",
+        "line": 146,
+        "section": "31:24｜状态估计的脆弱性与莫拉维克悖论",
+        "status": "retained"
+      },
+      {
+        "timestamp": "36:00",
+        "line": 153,
+        "section": "36:00｜什么是机器人学习，什么是机器人",
+        "status": "retained"
+      },
+      {
+        "timestamp": "36:41",
+        "line": 153,
+        "section": "36:00｜什么是机器人学习，什么是机器人",
+        "status": "retained"
+      },
+      {
+        "timestamp": "37:04",
+        "line": 153,
+        "section": "36:00｜什么是机器人学习，什么是机器人",
+        "status": "retained"
+      },
+      {
+        "timestamp": "37:49",
+        "line": 153,
+        "section": "36:00｜什么是机器人学习，什么是机器人",
+        "status": "retained"
+      },
+      {
+        "timestamp": "38:12",
+        "line": 160,
+        "section": "36:00｜什么是机器人学习，什么是机器人",
+        "status": "retained"
+      },
+      {
+        "timestamp": "38:42",
+        "line": 160,
+        "section": "36:00｜什么是机器人学习，什么是机器人",
+        "status": "retained"
+      },
+      {
+        "timestamp": "39:35",
+        "line": 160,
+        "section": "36:00｜什么是机器人学习，什么是机器人",
+        "status": "retained"
+      },
+      {
+        "timestamp": "40:06",
+        "line": 160,
+        "section": "36:00｜什么是机器人学习，什么是机器人",
+        "status": "retained"
+      },
+      {
+        "timestamp": "40:37",
+        "line": 171,
+        "section": "40:37｜硬件、算力、数据与模型的进展",
+        "status": "retained"
+      },
+      {
+        "timestamp": "41:07",
+        "line": 171,
+        "section": "40:37｜硬件、算力、数据与模型的进展",
+        "status": "retained"
+      },
+      {
+        "timestamp": "41:51",
+        "line": 171,
+        "section": "40:37｜硬件、算力、数据与模型的进展",
+        "status": "retained"
+      },
+      {
+        "timestamp": "42:14",
+        "line": 176,
+        "section": "40:37｜硬件、算力、数据与模型的进展",
+        "status": "retained"
+      },
+      {
+        "timestamp": "43:02",
+        "line": 176,
+        "section": "40:37｜硬件、算力、数据与模型的进展",
+        "status": "retained"
+      },
+      {
+        "timestamp": "43:29",
+        "line": 176,
+        "section": "40:37｜硬件、算力、数据与模型的进展",
+        "status": "retained"
+      },
+      {
+        "timestamp": "44:02",
+        "line": 183,
+        "section": "40:37｜硬件、算力、数据与模型的进展",
+        "status": "retained"
+      },
+      {
+        "timestamp": "44:51",
+        "line": 183,
+        "section": "40:37｜硬件、算力、数据与模型的进展",
+        "status": "retained"
+      },
+      {
+        "timestamp": "45:25",
+        "line": 192,
+        "section": "40:37｜硬件、算力、数据与模型的进展",
+        "status": "retained"
+      },
+      {
+        "timestamp": "46:17",
+        "line": 192,
+        "section": "40:37｜硬件、算力、数据与模型的进展",
+        "status": "retained"
+      },
+      {
+        "timestamp": "46:54",
+        "line": 192,
+        "section": "40:37｜硬件、算力、数据与模型的进展",
+        "status": "retained"
+      },
+      {
+        "timestamp": "47:19",
+        "line": 201,
+        "section": "47:19｜通用机器人策略与多模态序列建模",
+        "status": "retained"
+      },
+      {
+        "timestamp": "47:43",
+        "line": 201,
+        "section": "47:19｜通用机器人策略与多模态序列建模",
+        "status": "retained"
+      },
+      {
+        "timestamp": "48:22",
+        "line": 201,
+        "section": "47:19｜通用机器人策略与多模态序列建模",
+        "status": "retained"
+      },
+      {
+        "timestamp": "48:51",
+        "line": 206,
+        "section": "47:19｜通用机器人策略与多模态序列建模",
+        "status": "retained"
+      },
+      {
+        "timestamp": "49:38",
+        "line": 206,
+        "section": "47:19｜通用机器人策略与多模态序列建模",
+        "status": "retained"
+      },
+      {
+        "timestamp": "50:12",
+        "line": 213,
+        "section": "47:19｜通用机器人策略与多模态序列建模",
+        "status": "retained"
+      },
+      {
+        "timestamp": "50:34",
+        "line": 213,
+        "section": "47:19｜通用机器人策略与多模态序列建模",
+        "status": "retained"
+      },
+      {
+        "timestamp": "51:11",
+        "line": 213,
+        "section": "47:19｜通用机器人策略与多模态序列建模",
+        "status": "retained"
+      },
+      {
+        "timestamp": "51:59",
+        "line": 213,
+        "section": "47:19｜通用机器人策略与多模态序列建模",
+        "status": "retained"
+      },
+      {
+        "timestamp": "52:23",
+        "line": 222,
+        "section": "52:23｜规模化机器人学习仍然面临什么困难",
+        "status": "retained"
+      },
+      {
+        "timestamp": "52:56",
+        "line": 222,
+        "section": "52:23｜规模化机器人学习仍然面临什么困难",
+        "status": "retained"
+      },
+      {
+        "timestamp": "53:43",
+        "line": 222,
+        "section": "52:23｜规模化机器人学习仍然面临什么困难",
+        "status": "retained"
+      },
+      {
+        "timestamp": "54:24",
+        "line": 222,
+        "section": "52:23｜规模化机器人学习仍然面临什么困难",
+        "status": "retained"
+      },
+      {
+        "timestamp": "55:01",
+        "line": 235,
+        "section": "55:01｜模仿学习、强化学习与课程路线",
+        "status": "retained"
+      },
+      {
+        "timestamp": "55:34",
+        "line": 235,
+        "section": "55:01｜模仿学习、强化学习与课程路线",
+        "status": "retained"
+      },
+      {
+        "timestamp": "56:12",
+        "line": 235,
+        "section": "55:01｜模仿学习、强化学习与课程路线",
+        "status": "retained"
+      },
+      {
+        "timestamp": "56:55",
+        "line": 242,
+        "section": "55:01｜模仿学习、强化学习与课程路线",
+        "status": "retained"
+      },
+      {
+        "timestamp": "57:18",
+        "line": 242,
+        "section": "55:01｜模仿学习、强化学习与课程路线",
+        "status": "retained"
+      },
+      {
+        "timestamp": "58:04",
+        "line": 242,
+        "section": "55:01｜模仿学习、强化学习与课程路线",
+        "status": "retained"
+      },
+      {
+        "timestamp": "58:38",
+        "line": 247,
+        "section": "55:01｜模仿学习、强化学习与课程路线",
+        "status": "retained"
+      },
+      {
+        "timestamp": "59:25",
+        "line": 247,
+        "section": "55:01｜模仿学习、强化学习与课程路线",
+        "status": "retained"
+      },
+      {
+        "timestamp": "59:57",
+        "line": 254,
+        "section": "59:57｜课程希望帮助你理解的变化",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:00:38",
+        "line": 254,
+        "section": "59:57｜课程希望帮助你理解的变化",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:01:21",
+        "line": 254,
+        "section": "59:57｜课程希望帮助你理解的变化",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:02:01",
+        "line": 259,
+        "section": "59:57｜课程希望帮助你理解的变化",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:02:51",
+        "line": 259,
+        "section": "59:57｜课程希望帮助你理解的变化",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:03:18",
+        "line": 264,
+        "section": "59:57｜课程希望帮助你理解的变化",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:03:46",
+        "line": 264,
+        "section": "59:57｜课程希望帮助你理解的变化",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:04:15",
+        "line": 264,
+        "section": "59:57｜课程希望帮助你理解的变化",
+        "status": "retained"
+      }
+    ]
+  },
+  "2": {
+    "exists": true,
+    "source_unchanged": true,
+    "source_segments": 79,
+    "retained_segments": 79,
+    "omitted_segments": 0,
+    "missing": [],
+    "extra": [],
+    "duplicated": [],
+    "chars": 11034,
+    "replacement_characters": 0,
+    "math_blocks_even": true,
+    "coverage": [
+      {
+        "timestamp": "00:00",
+        "line": 7,
+        "section": "00:00｜课程反馈与不同机器人之间的共同语言",
+        "status": "retained"
+      },
+      {
+        "timestamp": "00:39",
+        "line": 7,
+        "section": "00:00｜课程反馈与不同机器人之间的共同语言",
+        "status": "retained"
+      },
+      {
+        "timestamp": "01:20",
+        "line": 12,
+        "section": "00:00｜课程反馈与不同机器人之间的共同语言",
+        "status": "retained"
+      },
+      {
+        "timestamp": "01:57",
+        "line": 12,
+        "section": "00:00｜课程反馈与不同机器人之间的共同语言",
+        "status": "retained"
+      },
+      {
+        "timestamp": "02:35",
+        "line": 19,
+        "section": "02:35｜刚体运动、SE(2)、SE(3) 与坐标变换",
+        "status": "retained"
+      },
+      {
+        "timestamp": "03:02",
+        "line": 19,
+        "section": "02:35｜刚体运动、SE(2)、SE(3) 与坐标变换",
+        "status": "retained"
+      },
+      {
+        "timestamp": "03:31",
+        "line": 19,
+        "section": "02:35｜刚体运动、SE(2)、SE(3) 与坐标变换",
+        "status": "retained"
+      },
+      {
+        "timestamp": "04:07",
+        "line": 26,
+        "section": "02:35｜刚体运动、SE(2)、SE(3) 与坐标变换",
+        "status": "retained"
+      },
+      {
+        "timestamp": "04:37",
+        "line": 26,
+        "section": "02:35｜刚体运动、SE(2)、SE(3) 与坐标变换",
+        "status": "retained"
+      },
+      {
+        "timestamp": "05:23",
+        "line": 26,
+        "section": "02:35｜刚体运动、SE(2)、SE(3) 与坐标变换",
+        "status": "retained"
+      },
+      {
+        "timestamp": "05:50",
+        "line": 52,
+        "section": "02:35｜刚体运动、SE(2)、SE(3) 与坐标变换",
+        "status": "retained"
+      },
+      {
+        "timestamp": "06:23",
+        "line": 52,
+        "section": "02:35｜刚体运动、SE(2)、SE(3) 与坐标变换",
+        "status": "retained"
+      },
+      {
+        "timestamp": "06:52",
+        "line": 52,
+        "section": "02:35｜刚体运动、SE(2)、SE(3) 与坐标变换",
+        "status": "retained"
+      },
+      {
+        "timestamp": "07:22",
+        "line": 68,
+        "section": "07:22｜连杆、关节、末端执行器与自由度",
+        "status": "retained"
+      },
+      {
+        "timestamp": "07:59",
+        "line": 68,
+        "section": "07:22｜连杆、关节、末端执行器与自由度",
+        "status": "retained"
+      },
+      {
+        "timestamp": "08:36",
+        "line": 68,
+        "section": "07:22｜连杆、关节、末端执行器与自由度",
+        "status": "retained"
+      },
+      {
+        "timestamp": "09:18",
+        "line": 79,
+        "section": "07:22｜连杆、关节、末端执行器与自由度",
+        "status": "retained"
+      },
+      {
+        "timestamp": "09:50",
+        "line": 79,
+        "section": "07:22｜连杆、关节、末端执行器与自由度",
+        "status": "retained"
+      },
+      {
+        "timestamp": "10:15",
+        "line": 79,
+        "section": "07:22｜连杆、关节、末端执行器与自由度",
+        "status": "retained"
+      },
+      {
+        "timestamp": "10:55",
+        "line": 90,
+        "section": "07:22｜连杆、关节、末端执行器与自由度",
+        "status": "retained"
+      },
+      {
+        "timestamp": "11:24",
+        "line": 90,
+        "section": "07:22｜连杆、关节、末端执行器与自由度",
+        "status": "retained"
+      },
+      {
+        "timestamp": "12:13",
+        "line": 90,
+        "section": "07:22｜连杆、关节、末端执行器与自由度",
+        "status": "retained"
+      },
+      {
+        "timestamp": "12:49",
+        "line": 105,
+        "section": "12:49｜构型空间、工作空间与任务空间",
+        "status": "retained"
+      },
+      {
+        "timestamp": "13:31",
+        "line": 105,
+        "section": "12:49｜构型空间、工作空间与任务空间",
+        "status": "retained"
+      },
+      {
+        "timestamp": "14:15",
+        "line": 112,
+        "section": "12:49｜构型空间、工作空间与任务空间",
+        "status": "retained"
+      },
+      {
+        "timestamp": "14:44",
+        "line": 112,
+        "section": "12:49｜构型空间、工作空间与任务空间",
+        "status": "retained"
+      },
+      {
+        "timestamp": "15:13",
+        "line": 117,
+        "section": "12:49｜构型空间、工作空间与任务空间",
+        "status": "retained"
+      },
+      {
+        "timestamp": "15:59",
+        "line": 117,
+        "section": "12:49｜构型空间、工作空间与任务空间",
+        "status": "retained"
+      },
+      {
+        "timestamp": "16:43",
+        "line": 122,
+        "section": "12:49｜构型空间、工作空间与任务空间",
+        "status": "retained"
+      },
+      {
+        "timestamp": "17:16",
+        "line": 122,
+        "section": "12:49｜构型空间、工作空间与任务空间",
+        "status": "retained"
+      },
+      {
+        "timestamp": "18:00",
+        "line": 127,
+        "section": "12:49｜构型空间、工作空间与任务空间",
+        "status": "retained"
+      },
+      {
+        "timestamp": "18:50",
+        "line": 127,
+        "section": "12:49｜构型空间、工作空间与任务空间",
+        "status": "retained"
+      },
+      {
+        "timestamp": "19:15",
+        "line": 127,
+        "section": "12:49｜构型空间、工作空间与任务空间",
+        "status": "retained"
+      },
+      {
+        "timestamp": "19:46",
+        "line": 134,
+        "section": "19:46｜正向运动学、逆向运动学与优化求解",
+        "status": "retained"
+      },
+      {
+        "timestamp": "20:29",
+        "line": 134,
+        "section": "19:46｜正向运动学、逆向运动学与优化求解",
+        "status": "retained"
+      },
+      {
+        "timestamp": "21:00",
+        "line": 143,
+        "section": "19:46｜正向运动学、逆向运动学与优化求解",
+        "status": "retained"
+      },
+      {
+        "timestamp": "21:31",
+        "line": 143,
+        "section": "19:46｜正向运动学、逆向运动学与优化求解",
+        "status": "retained"
+      },
+      {
+        "timestamp": "21:56",
+        "line": 143,
+        "section": "19:46｜正向运动学、逆向运动学与优化求解",
+        "status": "retained"
+      },
+      {
+        "timestamp": "22:34",
+        "line": 169,
+        "section": "22:34｜从目标关节角到平滑轨迹",
+        "status": "retained"
+      },
+      {
+        "timestamp": "23:16",
+        "line": 169,
+        "section": "22:34｜从目标关节角到平滑轨迹",
+        "status": "retained"
+      },
+      {
+        "timestamp": "24:07",
+        "line": 182,
+        "section": "22:34｜从目标关节角到平滑轨迹",
+        "status": "retained"
+      },
+      {
+        "timestamp": "24:39",
+        "line": 182,
+        "section": "22:34｜从目标关节角到平滑轨迹",
+        "status": "retained"
+      },
+      {
+        "timestamp": "25:23",
+        "line": 182,
+        "section": "22:34｜从目标关节角到平滑轨迹",
+        "status": "retained"
+      },
+      {
+        "timestamp": "26:09",
+        "line": 203,
+        "section": "26:09｜PID 控制：让真实机器人跟随轨迹",
+        "status": "retained"
+      },
+      {
+        "timestamp": "26:55",
+        "line": 203,
+        "section": "26:09｜PID 控制：让真实机器人跟随轨迹",
+        "status": "retained"
+      },
+      {
+        "timestamp": "27:23",
+        "line": 203,
+        "section": "26:09｜PID 控制：让真实机器人跟随轨迹",
+        "status": "retained"
+      },
+      {
+        "timestamp": "27:42",
+        "line": 203,
+        "section": "26:09｜PID 控制：让真实机器人跟随轨迹",
+        "status": "retained"
+      },
+      {
+        "timestamp": "28:19",
+        "line": 231,
+        "section": "28:19｜从运动控制到长期序贯决策",
+        "status": "retained"
+      },
+      {
+        "timestamp": "28:46",
+        "line": 231,
+        "section": "28:19｜从运动控制到长期序贯决策",
+        "status": "retained"
+      },
+      {
+        "timestamp": "29:13",
+        "line": 231,
+        "section": "28:19｜从运动控制到长期序贯决策",
+        "status": "retained"
+      },
+      {
+        "timestamp": "29:46",
+        "line": 231,
+        "section": "28:19｜从运动控制到长期序贯决策",
+        "status": "retained"
+      },
+      {
+        "timestamp": "30:21",
+        "line": 231,
+        "section": "28:19｜从运动控制到长期序贯决策",
+        "status": "retained"
+      },
+      {
+        "timestamp": "30:53",
+        "line": 240,
+        "section": "30:53｜策略、时间与状态观测",
+        "status": "retained"
+      },
+      {
+        "timestamp": "31:36",
+        "line": 240,
+        "section": "30:53｜策略、时间与状态观测",
+        "status": "retained"
+      },
+      {
+        "timestamp": "32:11",
+        "line": 240,
+        "section": "30:53｜策略、时间与状态观测",
+        "status": "retained"
+      },
+      {
+        "timestamp": "32:47",
+        "line": 240,
+        "section": "30:53｜策略、时间与状态观测",
+        "status": "retained"
+      },
+      {
+        "timestamp": "33:23",
+        "line": 255,
+        "section": "30:53｜策略、时间与状态观测",
+        "status": "retained"
+      },
+      {
+        "timestamp": "33:50",
+        "line": 255,
+        "section": "30:53｜策略、时间与状态观测",
+        "status": "retained"
+      },
+      {
+        "timestamp": "34:35",
+        "line": 255,
+        "section": "30:53｜策略、时间与状态观测",
+        "status": "retained"
+      },
+      {
+        "timestamp": "35:12",
+        "line": 264,
+        "section": "35:12｜马尔可夫性质与 MDP 的统一表述",
+        "status": "retained"
+      },
+      {
+        "timestamp": "35:39",
+        "line": 264,
+        "section": "35:12｜马尔可夫性质与 MDP 的统一表述",
+        "status": "retained"
+      },
+      {
+        "timestamp": "36:03",
+        "line": 269,
+        "section": "35:12｜马尔可夫性质与 MDP 的统一表述",
+        "status": "retained"
+      },
+      {
+        "timestamp": "36:28",
+        "line": 269,
+        "section": "35:12｜马尔可夫性质与 MDP 的统一表述",
+        "status": "retained"
+      },
+      {
+        "timestamp": "37:11",
+        "line": 269,
+        "section": "35:12｜马尔可夫性质与 MDP 的统一表述",
+        "status": "retained"
+      },
+      {
+        "timestamp": "37:52",
+        "line": 288,
+        "section": "37:52｜状态空间、动作空间、转移模型与奖励",
+        "status": "retained"
+      },
+      {
+        "timestamp": "38:33",
+        "line": 288,
+        "section": "37:52｜状态空间、动作空间、转移模型与奖励",
+        "status": "retained"
+      },
+      {
+        "timestamp": "38:59",
+        "line": 293,
+        "section": "37:52｜状态空间、动作空间、转移模型与奖励",
+        "status": "retained"
+      },
+      {
+        "timestamp": "39:34",
+        "line": 296,
+        "section": "37:52｜状态空间、动作空间、转移模型与奖励",
+        "status": "retained"
+      },
+      {
+        "timestamp": "40:12",
+        "line": 296,
+        "section": "37:52｜状态空间、动作空间、转移模型与奖励",
+        "status": "retained"
+      },
+      {
+        "timestamp": "40:34",
+        "line": 311,
+        "section": "37:52｜状态空间、动作空间、转移模型与奖励",
+        "status": "retained"
+      },
+      {
+        "timestamp": "41:15",
+        "line": 311,
+        "section": "37:52｜状态空间、动作空间、转移模型与奖励",
+        "status": "retained"
+      },
+      {
+        "timestamp": "41:43",
+        "line": 311,
+        "section": "37:52｜状态空间、动作空间、转移模型与奖励",
+        "status": "retained"
+      },
+      {
+        "timestamp": "42:08",
+        "line": 320,
+        "section": "42:08｜轨迹概率与规划时域",
+        "status": "retained"
+      },
+      {
+        "timestamp": "42:55",
+        "line": 320,
+        "section": "42:08｜轨迹概率与规划时域",
+        "status": "retained"
+      },
+      {
+        "timestamp": "43:18",
+        "line": 338,
+        "section": "42:08｜轨迹概率与规划时域",
+        "status": "retained"
+      },
+      {
+        "timestamp": "43:47",
+        "line": 338,
+        "section": "42:08｜轨迹概率与规划时域",
+        "status": "retained"
+      },
+      {
+        "timestamp": "44:34",
+        "line": 338,
+        "section": "42:08｜轨迹概率与规划时域",
+        "status": "retained"
+      },
+      {
+        "timestamp": "45:03",
+        "line": 349,
+        "section": "45:03｜期望回报与最优策略",
+        "status": "retained"
+      },
+      {
+        "timestamp": "45:30",
+        "line": 349,
+        "section": "45:03｜期望回报与最优策略",
+        "status": "retained"
+      }
+    ]
+  },
+  "3": {
+    "exists": true,
+    "source_unchanged": true,
+    "source_segments": 86,
+    "retained_segments": 86,
+    "omitted_segments": 0,
+    "missing": [],
+    "extra": [],
+    "duplicated": [],
+    "chars": 10018,
+    "replacement_characters": 0,
+    "math_blocks_even": true,
+    "coverage": [
+      {
+        "timestamp": "00:00",
+        "line": 7,
+        "section": "00:00｜课程安排更新",
+        "status": "retained"
+      },
+      {
+        "timestamp": "00:47",
+        "line": 7,
+        "section": "00:00｜课程安排更新",
+        "status": "retained"
+      },
+      {
+        "timestamp": "01:27",
+        "line": 7,
+        "section": "00:00｜课程安排更新",
+        "status": "retained"
+      },
+      {
+        "timestamp": "02:01",
+        "line": 7,
+        "section": "00:00｜课程安排更新",
+        "status": "retained"
+      },
+      {
+        "timestamp": "02:29",
+        "line": 18,
+        "section": "02:29｜从专家轨迹到行为克隆",
+        "status": "retained"
+      },
+      {
+        "timestamp": "03:14",
+        "line": 18,
+        "section": "02:29｜从专家轨迹到行为克隆",
+        "status": "retained"
+      },
+      {
+        "timestamp": "03:45",
+        "line": 18,
+        "section": "02:29｜从专家轨迹到行为克隆",
+        "status": "retained"
+      },
+      {
+        "timestamp": "04:07",
+        "line": 25,
+        "section": "02:29｜从专家轨迹到行为克隆",
+        "status": "retained"
+      },
+      {
+        "timestamp": "04:35",
+        "line": 25,
+        "section": "02:29｜从专家轨迹到行为克隆",
+        "status": "retained"
+      },
+      {
+        "timestamp": "05:06",
+        "line": 36,
+        "section": "02:29｜从专家轨迹到行为克隆",
+        "status": "retained"
+      },
+      {
+        "timestamp": "05:43",
+        "line": 36,
+        "section": "02:29｜从专家轨迹到行为克隆",
+        "status": "retained"
+      },
+      {
+        "timestamp": "06:23",
+        "line": 43,
+        "section": "06:23｜分布偏移与误差累积",
+        "status": "retained"
+      },
+      {
+        "timestamp": "06:54",
+        "line": 43,
+        "section": "06:23｜分布偏移与误差累积",
+        "status": "retained"
+      },
+      {
+        "timestamp": "07:40",
+        "line": 43,
+        "section": "06:23｜分布偏移与误差累积",
+        "status": "retained"
+      },
+      {
+        "timestamp": "08:08",
+        "line": 43,
+        "section": "06:23｜分布偏移与误差累积",
+        "status": "retained"
+      },
+      {
+        "timestamp": "08:48",
+        "line": 54,
+        "section": "08:48｜行为克隆能否真实工作：汽车与森林无人机",
+        "status": "retained"
+      },
+      {
+        "timestamp": "09:30",
+        "line": 54,
+        "section": "08:48｜行为克隆能否真实工作：汽车与森林无人机",
+        "status": "retained"
+      },
+      {
+        "timestamp": "10:11",
+        "line": 59,
+        "section": "08:48｜行为克隆能否真实工作：汽车与森林无人机",
+        "status": "retained"
+      },
+      {
+        "timestamp": "10:52",
+        "line": 59,
+        "section": "08:48｜行为克隆能否真实工作：汽车与森林无人机",
+        "status": "retained"
+      },
+      {
+        "timestamp": "11:27",
+        "line": 59,
+        "section": "08:48｜行为克隆能否真实工作：汽车与森林无人机",
+        "status": "retained"
+      },
+      {
+        "timestamp": "12:05",
+        "line": 64,
+        "section": "08:48｜行为克隆能否真实工作：汽车与森林无人机",
+        "status": "retained"
+      },
+      {
+        "timestamp": "12:44",
+        "line": 64,
+        "section": "08:48｜行为克隆能否真实工作：汽车与森林无人机",
+        "status": "retained"
+      },
+      {
+        "timestamp": "13:17",
+        "line": 69,
+        "section": "08:48｜行为克隆能否真实工作：汽车与森林无人机",
+        "status": "retained"
+      },
+      {
+        "timestamp": "14:09",
+        "line": 69,
+        "section": "08:48｜行为克隆能否真实工作：汽车与森林无人机",
+        "status": "retained"
+      },
+      {
+        "timestamp": "14:49",
+        "line": 69,
+        "section": "08:48｜行为克隆能否真实工作：汽车与森林无人机",
+        "status": "retained"
+      },
+      {
+        "timestamp": "15:26",
+        "line": 76,
+        "section": "15:26｜行为克隆的误差为什么可能按时域平方增长",
+        "status": "retained"
+      },
+      {
+        "timestamp": "15:54",
+        "line": 76,
+        "section": "15:26｜行为克隆的误差为什么可能按时域平方增长",
+        "status": "retained"
+      },
+      {
+        "timestamp": "16:22",
+        "line": 81,
+        "section": "15:26｜行为克隆的误差为什么可能按时域平方增长",
+        "status": "retained"
+      },
+      {
+        "timestamp": "16:58",
+        "line": 81,
+        "section": "15:26｜行为克隆的误差为什么可能按时域平方增长",
+        "status": "retained"
+      },
+      {
+        "timestamp": "17:36",
+        "line": 81,
+        "section": "15:26｜行为克隆的误差为什么可能按时域平方增长",
+        "status": "retained"
+      },
+      {
+        "timestamp": "18:16",
+        "line": 94,
+        "section": "18:16｜DAgger：在策略实际访问的状态上收集专家标注",
+        "status": "retained"
+      },
+      {
+        "timestamp": "18:50",
+        "line": 94,
+        "section": "18:16｜DAgger：在策略实际访问的状态上收集专家标注",
+        "status": "retained"
+      },
+      {
+        "timestamp": "19:30",
+        "line": 94,
+        "section": "18:16｜DAgger：在策略实际访问的状态上收集专家标注",
+        "status": "retained"
+      },
+      {
+        "timestamp": "20:03",
+        "line": 106,
+        "section": "18:16｜DAgger：在策略实际访问的状态上收集专家标注",
+        "status": "retained"
+      },
+      {
+        "timestamp": "20:46",
+        "line": 113,
+        "section": "20:46｜人类接管与主动请求帮助",
+        "status": "retained"
+      },
+      {
+        "timestamp": "21:14",
+        "line": 113,
+        "section": "20:46｜人类接管与主动请求帮助",
+        "status": "retained"
+      },
+      {
+        "timestamp": "21:48",
+        "line": 113,
+        "section": "20:46｜人类接管与主动请求帮助",
+        "status": "retained"
+      },
+      {
+        "timestamp": "22:36",
+        "line": 120,
+        "section": "20:46｜人类接管与主动请求帮助",
+        "status": "retained"
+      },
+      {
+        "timestamp": "23:09",
+        "line": 120,
+        "section": "20:46｜人类接管与主动请求帮助",
+        "status": "retained"
+      },
+      {
+        "timestamp": "23:58",
+        "line": 120,
+        "section": "20:46｜人类接管与主动请求帮助",
+        "status": "retained"
+      },
+      {
+        "timestamp": "24:25",
+        "line": 127,
+        "section": "20:46｜人类接管与主动请求帮助",
+        "status": "retained"
+      },
+      {
+        "timestamp": "25:07",
+        "line": 127,
+        "section": "20:46｜人类接管与主动请求帮助",
+        "status": "retained"
+      },
+      {
+        "timestamp": "25:28",
+        "line": 134,
+        "section": "25:28｜非马尔可夫示范：历史、意图与特权信息",
+        "status": "retained"
+      },
+      {
+        "timestamp": "26:12",
+        "line": 134,
+        "section": "25:28｜非马尔可夫示范：历史、意图与特权信息",
+        "status": "retained"
+      },
+      {
+        "timestamp": "27:04",
+        "line": 134,
+        "section": "25:28｜非马尔可夫示范：历史、意图与特权信息",
+        "status": "retained"
+      },
+      {
+        "timestamp": "27:36",
+        "line": 141,
+        "section": "25:28｜非马尔可夫示范：历史、意图与特权信息",
+        "status": "retained"
+      },
+      {
+        "timestamp": "28:02",
+        "line": 141,
+        "section": "25:28｜非马尔可夫示范：历史、意图与特权信息",
+        "status": "retained"
+      },
+      {
+        "timestamp": "28:25",
+        "line": 141,
+        "section": "25:28｜非马尔可夫示范：历史、意图与特权信息",
+        "status": "retained"
+      },
+      {
+        "timestamp": "29:07",
+        "line": 148,
+        "section": "29:07｜加入历史的代价：因果混淆",
+        "status": "retained"
+      },
+      {
+        "timestamp": "29:47",
+        "line": 148,
+        "section": "29:07｜加入历史的代价：因果混淆",
+        "status": "retained"
+      },
+      {
+        "timestamp": "30:23",
+        "line": 148,
+        "section": "29:07｜加入历史的代价：因果混淆",
+        "status": "retained"
+      },
+      {
+        "timestamp": "30:47",
+        "line": 153,
+        "section": "29:07｜加入历史的代价：因果混淆",
+        "status": "retained"
+      },
+      {
+        "timestamp": "31:11",
+        "line": 153,
+        "section": "29:07｜加入历史的代价：因果混淆",
+        "status": "retained"
+      },
+      {
+        "timestamp": "31:38",
+        "line": 153,
+        "section": "29:07｜加入历史的代价：因果混淆",
+        "status": "retained"
+      },
+      {
+        "timestamp": "32:24",
+        "line": 162,
+        "section": "32:24｜多模态行为与均方误差的平均化问题",
+        "status": "retained"
+      },
+      {
+        "timestamp": "32:58",
+        "line": 162,
+        "section": "32:24｜多模态行为与均方误差的平均化问题",
+        "status": "retained"
+      },
+      {
+        "timestamp": "33:33",
+        "line": 169,
+        "section": "32:24｜多模态行为与均方误差的平均化问题",
+        "status": "retained"
+      },
+      {
+        "timestamp": "34:06",
+        "line": 169,
+        "section": "32:24｜多模态行为与均方误差的平均化问题",
+        "status": "retained"
+      },
+      {
+        "timestamp": "34:34",
+        "line": 176,
+        "section": "34:34｜表示多模态动作的四类工具",
+        "status": "retained"
+      },
+      {
+        "timestamp": "34:58",
+        "line": 176,
+        "section": "34:34｜表示多模态动作的四类工具",
+        "status": "retained"
+      },
+      {
+        "timestamp": "35:35",
+        "line": 181,
+        "section": "34:34｜表示多模态动作的四类工具",
+        "status": "retained"
+      },
+      {
+        "timestamp": "36:10",
+        "line": 181,
+        "section": "34:34｜表示多模态动作的四类工具",
+        "status": "retained"
+      },
+      {
+        "timestamp": "37:00",
+        "line": 181,
+        "section": "34:34｜表示多模态动作的四类工具",
+        "status": "retained"
+      },
+      {
+        "timestamp": "37:28",
+        "line": 192,
+        "section": "34:34｜表示多模态动作的四类工具",
+        "status": "retained"
+      },
+      {
+        "timestamp": "38:13",
+        "line": 192,
+        "section": "34:34｜表示多模态动作的四类工具",
+        "status": "retained"
+      },
+      {
+        "timestamp": "38:39",
+        "line": 192,
+        "section": "34:34｜表示多模态动作的四类工具",
+        "status": "retained"
+      },
+      {
+        "timestamp": "39:04",
+        "line": 192,
+        "section": "34:34｜表示多模态动作的四类工具",
+        "status": "retained"
+      },
+      {
+        "timestamp": "39:42",
+        "line": 199,
+        "section": "34:34｜表示多模态动作的四类工具",
+        "status": "retained"
+      },
+      {
+        "timestamp": "40:04",
+        "line": 199,
+        "section": "34:34｜表示多模态动作的四类工具",
+        "status": "retained"
+      },
+      {
+        "timestamp": "40:30",
+        "line": 206,
+        "section": "40:30｜潜在意图、任务条件与目标到达",
+        "status": "retained"
+      },
+      {
+        "timestamp": "41:10",
+        "line": 206,
+        "section": "40:30｜潜在意图、任务条件与目标到达",
+        "status": "retained"
+      },
+      {
+        "timestamp": "41:42",
+        "line": 206,
+        "section": "40:30｜潜在意图、任务条件与目标到达",
+        "status": "retained"
+      },
+      {
+        "timestamp": "42:13",
+        "line": 213,
+        "section": "40:30｜潜在意图、任务条件与目标到达",
+        "status": "retained"
+      },
+      {
+        "timestamp": "42:46",
+        "line": 213,
+        "section": "40:30｜潜在意图、任务条件与目标到达",
+        "status": "retained"
+      },
+      {
+        "timestamp": "43:09",
+        "line": 213,
+        "section": "40:30｜潜在意图、任务条件与目标到达",
+        "status": "retained"
+      },
+      {
+        "timestamp": "43:33",
+        "line": 222,
+        "section": "43:33｜从自由玩耍数据中学习潜在计划",
+        "status": "retained"
+      },
+      {
+        "timestamp": "44:14",
+        "line": 222,
+        "section": "43:33｜从自由玩耍数据中学习潜在计划",
+        "status": "retained"
+      },
+      {
+        "timestamp": "44:37",
+        "line": 222,
+        "section": "43:33｜从自由玩耍数据中学习潜在计划",
+        "status": "retained"
+      },
+      {
+        "timestamp": "45:00",
+        "line": 229,
+        "section": "43:33｜从自由玩耍数据中学习潜在计划",
+        "status": "retained"
+      },
+      {
+        "timestamp": "45:23",
+        "line": 229,
+        "section": "43:33｜从自由玩耍数据中学习潜在计划",
+        "status": "retained"
+      },
+      {
+        "timestamp": "45:58",
+        "line": 239,
+        "section": "43:33｜从自由玩耍数据中学习潜在计划",
+        "status": "retained"
+      },
+      {
+        "timestamp": "46:42",
+        "line": 246,
+        "section": "46:42｜语言目标与变分训练目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "47:21",
+        "line": 249,
+        "section": "46:42｜语言目标与变分训练目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "48:12",
+        "line": 249,
+        "section": "46:42｜语言目标与变分训练目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "49:07",
+        "line": 256,
+        "section": "46:42｜语言目标与变分训练目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "49:53",
+        "line": 256,
+        "section": "46:42｜语言目标与变分训练目标",
+        "status": "retained"
+      }
+    ]
+  },
+  "4": {
+    "exists": true,
+    "source_unchanged": true,
+    "source_segments": 86,
+    "retained_segments": 86,
+    "omitted_segments": 0,
+    "missing": [],
+    "extra": [],
+    "duplicated": [],
+    "chars": 10919,
+    "replacement_characters": 0,
+    "math_blocks_even": true,
+    "coverage": [
+      {
+        "timestamp": "00:00",
+        "line": 7,
+        "section": "00:00｜从模仿专家转向交互试错",
+        "status": "retained"
+      },
+      {
+        "timestamp": "00:24",
+        "line": 7,
+        "section": "00:00｜从模仿专家转向交互试错",
+        "status": "retained"
+      },
+      {
+        "timestamp": "01:07",
+        "line": 7,
+        "section": "00:00｜从模仿专家转向交互试错",
+        "status": "retained"
+      },
+      {
+        "timestamp": "01:43",
+        "line": 14,
+        "section": "00:00｜从模仿专家转向交互试错",
+        "status": "retained"
+      },
+      {
+        "timestamp": "02:13",
+        "line": 14,
+        "section": "00:00｜从模仿专家转向交互试错",
+        "status": "retained"
+      },
+      {
+        "timestamp": "03:09",
+        "line": 14,
+        "section": "00:00｜从模仿专家转向交互试错",
+        "status": "retained"
+      },
+      {
+        "timestamp": "03:43",
+        "line": 30,
+        "section": "03:43｜奖励不光滑，为什么仍能优化期望回报",
+        "status": "retained"
+      },
+      {
+        "timestamp": "04:24",
+        "line": 30,
+        "section": "03:43｜奖励不光滑，为什么仍能优化期望回报",
+        "status": "retained"
+      },
+      {
+        "timestamp": "04:53",
+        "line": 30,
+        "section": "03:43｜奖励不光滑，为什么仍能优化期望回报",
+        "status": "retained"
+      },
+      {
+        "timestamp": "05:32",
+        "line": 35,
+        "section": "03:43｜奖励不光滑，为什么仍能优化期望回报",
+        "status": "retained"
+      },
+      {
+        "timestamp": "06:21",
+        "line": 35,
+        "section": "03:43｜奖励不光滑，为什么仍能优化期望回报",
+        "status": "retained"
+      },
+      {
+        "timestamp": "06:49",
+        "line": 35,
+        "section": "03:43｜奖励不光滑，为什么仍能优化期望回报",
+        "status": "retained"
+      },
+      {
+        "timestamp": "07:19",
+        "line": 50,
+        "section": "07:19｜价值函数：不必每次等到整条轨迹结束",
+        "status": "retained"
+      },
+      {
+        "timestamp": "07:53",
+        "line": 50,
+        "section": "07:19｜价值函数：不必每次等到整条轨迹结束",
+        "status": "retained"
+      },
+      {
+        "timestamp": "08:34",
+        "line": 50,
+        "section": "07:19｜价值函数：不必每次等到整条轨迹结束",
+        "status": "retained"
+      },
+      {
+        "timestamp": "09:12",
+        "line": 55,
+        "section": "07:19｜价值函数：不必每次等到整条轨迹结束",
+        "status": "retained"
+      },
+      {
+        "timestamp": "10:03",
+        "line": 55,
+        "section": "07:19｜价值函数：不必每次等到整条轨迹结束",
+        "status": "retained"
+      },
+      {
+        "timestamp": "10:40",
+        "line": 74,
+        "section": "07:19｜价值函数：不必每次等到整条轨迹结束",
+        "status": "retained"
+      },
+      {
+        "timestamp": "11:18",
+        "line": 74,
+        "section": "07:19｜价值函数：不必每次等到整条轨迹结束",
+        "status": "retained"
+      },
+      {
+        "timestamp": "11:43",
+        "line": 74,
+        "section": "07:19｜价值函数：不必每次等到整条轨迹结束",
+        "status": "retained"
+      },
+      {
+        "timestamp": "12:13",
+        "line": 87,
+        "section": "12:13｜最优价值与价值迭代",
+        "status": "retained"
+      },
+      {
+        "timestamp": "12:42",
+        "line": 87,
+        "section": "12:13｜最优价值与价值迭代",
+        "status": "retained"
+      },
+      {
+        "timestamp": "13:18",
+        "line": 87,
+        "section": "12:13｜最优价值与价值迭代",
+        "status": "retained"
+      },
+      {
+        "timestamp": "13:54",
+        "line": 87,
+        "section": "12:13｜最优价值与价值迭代",
+        "status": "retained"
+      },
+      {
+        "timestamp": "14:34",
+        "line": 106,
+        "section": "12:13｜最优价值与价值迭代",
+        "status": "retained"
+      },
+      {
+        "timestamp": "15:10",
+        "line": 106,
+        "section": "12:13｜最优价值与价值迭代",
+        "status": "retained"
+      },
+      {
+        "timestamp": "15:44",
+        "line": 106,
+        "section": "12:13｜最优价值与价值迭代",
+        "status": "retained"
+      },
+      {
+        "timestamp": "16:20",
+        "line": 118,
+        "section": "12:13｜最优价值与价值迭代",
+        "status": "retained"
+      },
+      {
+        "timestamp": "16:51",
+        "line": 118,
+        "section": "12:13｜最优价值与价值迭代",
+        "status": "retained"
+      },
+      {
+        "timestamp": "17:23",
+        "line": 118,
+        "section": "12:13｜最优价值与价值迭代",
+        "status": "retained"
+      },
+      {
+        "timestamp": "18:16",
+        "line": 125,
+        "section": "18:16｜策略评估与策略迭代",
+        "status": "retained"
+      },
+      {
+        "timestamp": "18:58",
+        "line": 125,
+        "section": "18:16｜策略评估与策略迭代",
+        "status": "retained"
+      },
+      {
+        "timestamp": "19:36",
+        "line": 138,
+        "section": "18:16｜策略评估与策略迭代",
+        "status": "retained"
+      },
+      {
+        "timestamp": "20:04",
+        "line": 138,
+        "section": "18:16｜策略评估与策略迭代",
+        "status": "retained"
+      },
+      {
+        "timestamp": "20:45",
+        "line": 138,
+        "section": "18:16｜策略评估与策略迭代",
+        "status": "retained"
+      },
+      {
+        "timestamp": "21:25",
+        "line": 138,
+        "section": "18:16｜策略评估与策略迭代",
+        "status": "retained"
+      },
+      {
+        "timestamp": "21:53",
+        "line": 150,
+        "section": "21:53｜为什么引入动作价值 Q",
+        "status": "retained"
+      },
+      {
+        "timestamp": "22:32",
+        "line": 150,
+        "section": "21:53｜为什么引入动作价值 Q",
+        "status": "retained"
+      },
+      {
+        "timestamp": "22:59",
+        "line": 150,
+        "section": "21:53｜为什么引入动作价值 Q",
+        "status": "retained"
+      },
+      {
+        "timestamp": "23:20",
+        "line": 155,
+        "section": "21:53｜为什么引入动作价值 Q",
+        "status": "retained"
+      },
+      {
+        "timestamp": "24:06",
+        "line": 155,
+        "section": "21:53｜为什么引入动作价值 Q",
+        "status": "retained"
+      },
+      {
+        "timestamp": "24:40",
+        "line": 155,
+        "section": "21:53｜为什么引入动作价值 Q",
+        "status": "retained"
+      },
+      {
+        "timestamp": "25:03",
+        "line": 175,
+        "section": "25:03｜Q 学习：用经验样本代替动力学期望",
+        "status": "retained"
+      },
+      {
+        "timestamp": "25:40",
+        "line": 175,
+        "section": "25:03｜Q 学习：用经验样本代替动力学期望",
+        "status": "retained"
+      },
+      {
+        "timestamp": "26:27",
+        "line": 175,
+        "section": "25:03｜Q 学习：用经验样本代替动力学期望",
+        "status": "retained"
+      },
+      {
+        "timestamp": "27:03",
+        "line": 193,
+        "section": "25:03｜Q 学习：用经验样本代替动力学期望",
+        "status": "retained"
+      },
+      {
+        "timestamp": "27:52",
+        "line": 198,
+        "section": "27:52｜离策略 Q 学习与同策略 SARSA",
+        "status": "retained"
+      },
+      {
+        "timestamp": "28:20",
+        "line": 198,
+        "section": "27:52｜离策略 Q 学习与同策略 SARSA",
+        "status": "retained"
+      },
+      {
+        "timestamp": "29:07",
+        "line": 198,
+        "section": "27:52｜离策略 Q 学习与同策略 SARSA",
+        "status": "retained"
+      },
+      {
+        "timestamp": "29:58",
+        "line": 211,
+        "section": "27:52｜离策略 Q 学习与同策略 SARSA",
+        "status": "retained"
+      },
+      {
+        "timestamp": "30:40",
+        "line": 211,
+        "section": "27:52｜离策略 Q 学习与同策略 SARSA",
+        "status": "retained"
+      },
+      {
+        "timestamp": "31:34",
+        "line": 216,
+        "section": "27:52｜离策略 Q 学习与同策略 SARSA",
+        "status": "retained"
+      },
+      {
+        "timestamp": "31:59",
+        "line": 216,
+        "section": "27:52｜离策略 Q 学习与同策略 SARSA",
+        "status": "retained"
+      },
+      {
+        "timestamp": "32:24",
+        "line": 221,
+        "section": "32:24｜DQN：从表格扩展到像素观测",
+        "status": "retained"
+      },
+      {
+        "timestamp": "33:16",
+        "line": 221,
+        "section": "32:24｜DQN：从表格扩展到像素观测",
+        "status": "retained"
+      },
+      {
+        "timestamp": "33:44",
+        "line": 221,
+        "section": "32:24｜DQN：从表格扩展到像素观测",
+        "status": "retained"
+      },
+      {
+        "timestamp": "34:21",
+        "line": 221,
+        "section": "32:24｜DQN：从表格扩展到像素观测",
+        "status": "retained"
+      },
+      {
+        "timestamp": "34:56",
+        "line": 232,
+        "section": "34:56｜经验回放与延迟目标网络",
+        "status": "retained"
+      },
+      {
+        "timestamp": "35:35",
+        "line": 232,
+        "section": "34:56｜经验回放与延迟目标网络",
+        "status": "retained"
+      },
+      {
+        "timestamp": "36:22",
+        "line": 237,
+        "section": "34:56｜经验回放与延迟目标网络",
+        "status": "retained"
+      },
+      {
+        "timestamp": "36:59",
+        "line": 237,
+        "section": "34:56｜经验回放与延迟目标网络",
+        "status": "retained"
+      },
+      {
+        "timestamp": "37:32",
+        "line": 251,
+        "section": "34:56｜经验回放与延迟目标网络",
+        "status": "retained"
+      },
+      {
+        "timestamp": "38:11",
+        "line": 256,
+        "section": "38:11｜过估计偏差与 Double DQN",
+        "status": "retained"
+      },
+      {
+        "timestamp": "38:43",
+        "line": 256,
+        "section": "38:11｜过估计偏差与 Double DQN",
+        "status": "retained"
+      },
+      {
+        "timestamp": "39:19",
+        "line": 271,
+        "section": "39:19｜连续动作的最大化难题",
+        "status": "retained"
+      },
+      {
+        "timestamp": "39:50",
+        "line": 271,
+        "section": "39:19｜连续动作的最大化难题",
+        "status": "retained"
+      },
+      {
+        "timestamp": "40:11",
+        "line": 271,
+        "section": "39:19｜连续动作的最大化难题",
+        "status": "retained"
+      },
+      {
+        "timestamp": "40:40",
+        "line": 271,
+        "section": "39:19｜连续动作的最大化难题",
+        "status": "retained"
+      },
+      {
+        "timestamp": "41:24",
+        "line": 284,
+        "section": "41:24｜空间离散化：自主发现先推后抓",
+        "status": "retained"
+      },
+      {
+        "timestamp": "42:09",
+        "line": 284,
+        "section": "41:24｜空间离散化：自主发现先推后抓",
+        "status": "retained"
+      },
+      {
+        "timestamp": "42:40",
+        "line": 284,
+        "section": "41:24｜空间离散化：自主发现先推后抓",
+        "status": "retained"
+      },
+      {
+        "timestamp": "43:16",
+        "line": 293,
+        "section": "43:16｜蒙特卡洛采样、CEM 与 QT-Opt",
+        "status": "retained"
+      },
+      {
+        "timestamp": "43:46",
+        "line": 293,
+        "section": "43:16｜蒙特卡洛采样、CEM 与 QT-Opt",
+        "status": "retained"
+      },
+      {
+        "timestamp": "44:30",
+        "line": 298,
+        "section": "43:16｜蒙特卡洛采样、CEM 与 QT-Opt",
+        "status": "retained"
+      },
+      {
+        "timestamp": "45:17",
+        "line": 298,
+        "section": "43:16｜蒙特卡洛采样、CEM 与 QT-Opt",
+        "status": "retained"
+      },
+      {
+        "timestamp": "46:03",
+        "line": 308,
+        "section": "43:16｜蒙特卡洛采样、CEM 与 QT-Opt",
+        "status": "retained"
+      },
+      {
+        "timestamp": "46:42",
+        "line": 315,
+        "section": "46:42｜DDPG：用演员网络直接输出连续动作",
+        "status": "retained"
+      },
+      {
+        "timestamp": "47:14",
+        "line": 315,
+        "section": "46:42｜DDPG：用演员网络直接输出连续动作",
+        "status": "retained"
+      },
+      {
+        "timestamp": "47:40",
+        "line": 315,
+        "section": "46:42｜DDPG：用演员网络直接输出连续动作",
+        "status": "retained"
+      },
+      {
+        "timestamp": "48:14",
+        "line": 327,
+        "section": "46:42｜DDPG：用演员网络直接输出连续动作",
+        "status": "retained"
+      },
+      {
+        "timestamp": "48:54",
+        "line": 327,
+        "section": "46:42｜DDPG：用演员网络直接输出连续动作",
+        "status": "retained"
+      },
+      {
+        "timestamp": "49:26",
+        "line": 340,
+        "section": "46:42｜DDPG：用演员网络直接输出连续动作",
+        "status": "retained"
+      },
+      {
+        "timestamp": "50:05",
+        "line": 340,
+        "section": "46:42｜DDPG：用演员网络直接输出连续动作",
+        "status": "retained"
+      },
+      {
+        "timestamp": "50:32",
+        "line": 340,
+        "section": "46:42｜DDPG：用演员网络直接输出连续动作",
+        "status": "retained"
+      },
+      {
+        "timestamp": "51:22",
+        "line": 347,
+        "section": "51:22｜本讲方法的能力与取舍",
+        "status": "retained"
+      },
+      {
+        "timestamp": "52:06",
+        "line": 347,
+        "section": "51:22｜本讲方法的能力与取舍",
+        "status": "retained"
+      }
+    ]
+  },
+  "5": {
+    "exists": true,
+    "source_unchanged": true,
+    "source_segments": 84,
+    "retained_segments": 84,
+    "omitted_segments": 0,
+    "missing": [],
+    "extra": [],
+    "duplicated": [],
+    "chars": 11327,
+    "replacement_characters": 0,
+    "math_blocks_even": true,
+    "coverage": [
+      {
+        "timestamp": "00:00",
+        "line": 7,
+        "section": "00:00｜为什么直接优化策略",
+        "status": "retained"
+      },
+      {
+        "timestamp": "00:32",
+        "line": 7,
+        "section": "00:00｜为什么直接优化策略",
+        "status": "retained"
+      },
+      {
+        "timestamp": "01:11",
+        "line": 7,
+        "section": "00:00｜为什么直接优化策略",
+        "status": "retained"
+      },
+      {
+        "timestamp": "01:45",
+        "line": 7,
+        "section": "00:00｜为什么直接优化策略",
+        "status": "retained"
+      },
+      {
+        "timestamp": "02:20",
+        "line": 7,
+        "section": "00:00｜为什么直接优化策略",
+        "status": "retained"
+      },
+      {
+        "timestamp": "03:06",
+        "line": 16,
+        "section": "00:00｜为什么直接优化策略",
+        "status": "retained"
+      },
+      {
+        "timestamp": "03:53",
+        "line": 29,
+        "section": "03:53｜用蒙特卡洛方法评价当前策略",
+        "status": "retained"
+      },
+      {
+        "timestamp": "04:36",
+        "line": 29,
+        "section": "03:53｜用蒙特卡洛方法评价当前策略",
+        "status": "retained"
+      },
+      {
+        "timestamp": "05:08",
+        "line": 29,
+        "section": "03:53｜用蒙特卡洛方法评价当前策略",
+        "status": "retained"
+      },
+      {
+        "timestamp": "05:50",
+        "line": 45,
+        "section": "05:50｜策略梯度推导：对数导数技巧",
+        "status": "retained"
+      },
+      {
+        "timestamp": "06:21",
+        "line": 45,
+        "section": "05:50｜策略梯度推导：对数导数技巧",
+        "status": "retained"
+      },
+      {
+        "timestamp": "06:51",
+        "line": 45,
+        "section": "05:50｜策略梯度推导：对数导数技巧",
+        "status": "retained"
+      },
+      {
+        "timestamp": "07:24",
+        "line": 59,
+        "section": "05:50｜策略梯度推导：对数导数技巧",
+        "status": "retained"
+      },
+      {
+        "timestamp": "08:10",
+        "line": 59,
+        "section": "05:50｜策略梯度推导：对数导数技巧",
+        "status": "retained"
+      },
+      {
+        "timestamp": "08:52",
+        "line": 59,
+        "section": "05:50｜策略梯度推导：对数导数技巧",
+        "status": "retained"
+      },
+      {
+        "timestamp": "09:26",
+        "line": 59,
+        "section": "05:50｜策略梯度推导：对数导数技巧",
+        "status": "retained"
+      },
+      {
+        "timestamp": "10:19",
+        "line": 84,
+        "section": "05:50｜策略梯度推导：对数导数技巧",
+        "status": "retained"
+      },
+      {
+        "timestamp": "10:49",
+        "line": 84,
+        "section": "05:50｜策略梯度推导：对数导数技巧",
+        "status": "retained"
+      },
+      {
+        "timestamp": "11:16",
+        "line": 84,
+        "section": "05:50｜策略梯度推导：对数导数技巧",
+        "status": "retained"
+      },
+      {
+        "timestamp": "12:04",
+        "line": 87,
+        "section": "05:50｜策略梯度推导：对数导数技巧",
+        "status": "retained"
+      },
+      {
+        "timestamp": "12:45",
+        "line": 87,
+        "section": "05:50｜策略梯度推导：对数导数技巧",
+        "status": "retained"
+      },
+      {
+        "timestamp": "13:11",
+        "line": 87,
+        "section": "05:50｜策略梯度推导：对数导数技巧",
+        "status": "retained"
+      },
+      {
+        "timestamp": "13:50",
+        "line": 113,
+        "section": "13:50｜REINFORCE 与行为克隆的关系",
+        "status": "retained"
+      },
+      {
+        "timestamp": "14:16",
+        "line": 113,
+        "section": "13:50｜REINFORCE 与行为克隆的关系",
+        "status": "retained"
+      },
+      {
+        "timestamp": "14:54",
+        "line": 118,
+        "section": "13:50｜REINFORCE 与行为克隆的关系",
+        "status": "retained"
+      },
+      {
+        "timestamp": "15:15",
+        "line": 118,
+        "section": "13:50｜REINFORCE 与行为克隆的关系",
+        "status": "retained"
+      },
+      {
+        "timestamp": "15:42",
+        "line": 118,
+        "section": "13:50｜REINFORCE 与行为克隆的关系",
+        "status": "retained"
+      },
+      {
+        "timestamp": "16:27",
+        "line": 125,
+        "section": "16:27｜因果性与后续回报",
+        "status": "retained"
+      },
+      {
+        "timestamp": "16:50",
+        "line": 125,
+        "section": "16:27｜因果性与后续回报",
+        "status": "retained"
+      },
+      {
+        "timestamp": "17:33",
+        "line": 125,
+        "section": "16:27｜因果性与后续回报",
+        "status": "retained"
+      },
+      {
+        "timestamp": "18:05",
+        "line": 143,
+        "section": "18:05｜高方差、基线与相对评价",
+        "status": "retained"
+      },
+      {
+        "timestamp": "18:37",
+        "line": 143,
+        "section": "18:05｜高方差、基线与相对评价",
+        "status": "retained"
+      },
+      {
+        "timestamp": "19:08",
+        "line": 143,
+        "section": "18:05｜高方差、基线与相对评价",
+        "status": "retained"
+      },
+      {
+        "timestamp": "19:55",
+        "line": 148,
+        "section": "18:05｜高方差、基线与相对评价",
+        "status": "retained"
+      },
+      {
+        "timestamp": "20:35",
+        "line": 148,
+        "section": "18:05｜高方差、基线与相对评价",
+        "status": "retained"
+      },
+      {
+        "timestamp": "21:04",
+        "line": 148,
+        "section": "18:05｜高方差、基线与相对评价",
+        "status": "retained"
+      },
+      {
+        "timestamp": "21:43",
+        "line": 172,
+        "section": "21:43｜优势函数：这个动作比平常好多少",
+        "status": "retained"
+      },
+      {
+        "timestamp": "22:21",
+        "line": 172,
+        "section": "21:43｜优势函数：这个动作比平常好多少",
+        "status": "retained"
+      },
+      {
+        "timestamp": "22:48",
+        "line": 172,
+        "section": "21:43｜优势函数：这个动作比平常好多少",
+        "status": "retained"
+      },
+      {
+        "timestamp": "23:44",
+        "line": 172,
+        "section": "21:43｜优势函数：这个动作比平常好多少",
+        "status": "retained"
+      },
+      {
+        "timestamp": "24:22",
+        "line": 196,
+        "section": "24:22｜同策略采样的成本与重要性采样",
+        "status": "retained"
+      },
+      {
+        "timestamp": "25:05",
+        "line": 196,
+        "section": "24:22｜同策略采样的成本与重要性采样",
+        "status": "retained"
+      },
+      {
+        "timestamp": "25:35",
+        "line": 196,
+        "section": "24:22｜同策略采样的成本与重要性采样",
+        "status": "retained"
+      },
+      {
+        "timestamp": "26:08",
+        "line": 203,
+        "section": "24:22｜同策略采样的成本与重要性采样",
+        "status": "retained"
+      },
+      {
+        "timestamp": "26:38",
+        "line": 203,
+        "section": "24:22｜同策略采样的成本与重要性采样",
+        "status": "retained"
+      },
+      {
+        "timestamp": "27:41",
+        "line": 203,
+        "section": "24:22｜同策略采样的成本与重要性采样",
+        "status": "retained"
+      },
+      {
+        "timestamp": "28:20",
+        "line": 218,
+        "section": "28:20｜从轨迹权重到局部动作比率",
+        "status": "retained"
+      },
+      {
+        "timestamp": "28:54",
+        "line": 218,
+        "section": "28:20｜从轨迹权重到局部动作比率",
+        "status": "retained"
+      },
+      {
+        "timestamp": "29:21",
+        "line": 218,
+        "section": "28:20｜从轨迹权重到局部动作比率",
+        "status": "retained"
+      },
+      {
+        "timestamp": "29:58",
+        "line": 218,
+        "section": "28:20｜从轨迹权重到局部动作比率",
+        "status": "retained"
+      },
+      {
+        "timestamp": "30:32",
+        "line": 230,
+        "section": "28:20｜从轨迹权重到局部动作比率",
+        "status": "retained"
+      },
+      {
+        "timestamp": "31:05",
+        "line": 230,
+        "section": "28:20｜从轨迹权重到局部动作比率",
+        "status": "retained"
+      },
+      {
+        "timestamp": "31:39",
+        "line": 235,
+        "section": "28:20｜从轨迹权重到局部动作比率",
+        "status": "retained"
+      },
+      {
+        "timestamp": "32:11",
+        "line": 235,
+        "section": "28:20｜从轨迹权重到局部动作比率",
+        "status": "retained"
+      },
+      {
+        "timestamp": "32:39",
+        "line": 235,
+        "section": "28:20｜从轨迹权重到局部动作比率",
+        "status": "retained"
+      },
+      {
+        "timestamp": "33:24",
+        "line": 252,
+        "section": "33:24｜熵正则化与探索",
+        "status": "retained"
+      },
+      {
+        "timestamp": "33:53",
+        "line": 252,
+        "section": "33:24｜熵正则化与探索",
+        "status": "retained"
+      },
+      {
+        "timestamp": "34:44",
+        "line": 252,
+        "section": "33:24｜熵正则化与探索",
+        "status": "retained"
+      },
+      {
+        "timestamp": "35:14",
+        "line": 252,
+        "section": "33:24｜熵正则化与探索",
+        "status": "retained"
+      },
+      {
+        "timestamp": "35:56",
+        "line": 273,
+        "section": "35:56｜TRPO：约束策略不要变化太远",
+        "status": "retained"
+      },
+      {
+        "timestamp": "36:52",
+        "line": 273,
+        "section": "35:56｜TRPO：约束策略不要变化太远",
+        "status": "retained"
+      },
+      {
+        "timestamp": "37:25",
+        "line": 273,
+        "section": "35:56｜TRPO：约束策略不要变化太远",
+        "status": "retained"
+      },
+      {
+        "timestamp": "38:07",
+        "line": 298,
+        "section": "35:56｜TRPO：约束策略不要变化太远",
+        "status": "retained"
+      },
+      {
+        "timestamp": "38:47",
+        "line": 298,
+        "section": "35:56｜TRPO：约束策略不要变化太远",
+        "status": "retained"
+      },
+      {
+        "timestamp": "39:16",
+        "line": 303,
+        "section": "35:56｜TRPO：约束策略不要变化太远",
+        "status": "retained"
+      },
+      {
+        "timestamp": "40:05",
+        "line": 308,
+        "section": "40:05｜PPO：以裁剪代理目标简化优化",
+        "status": "retained"
+      },
+      {
+        "timestamp": "40:30",
+        "line": 308,
+        "section": "40:05｜PPO：以裁剪代理目标简化优化",
+        "status": "retained"
+      },
+      {
+        "timestamp": "41:27",
+        "line": 308,
+        "section": "40:05｜PPO：以裁剪代理目标简化优化",
+        "status": "retained"
+      },
+      {
+        "timestamp": "42:05",
+        "line": 330,
+        "section": "42:05｜机器人案例与 PPO 的完整目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "42:38",
+        "line": 330,
+        "section": "42:05｜机器人案例与 PPO 的完整目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "43:08",
+        "line": 330,
+        "section": "42:05｜机器人案例与 PPO 的完整目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "43:42",
+        "line": 335,
+        "section": "42:05｜机器人案例与 PPO 的完整目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "44:37",
+        "line": 335,
+        "section": "42:05｜机器人案例与 PPO 的完整目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "45:20",
+        "line": 335,
+        "section": "42:05｜机器人案例与 PPO 的完整目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "45:57",
+        "line": 357,
+        "section": "45:57｜自举与非对称信息",
+        "status": "retained"
+      },
+      {
+        "timestamp": "46:44",
+        "line": 357,
+        "section": "45:57｜自举与非对称信息",
+        "status": "retained"
+      },
+      {
+        "timestamp": "47:25",
+        "line": 366,
+        "section": "47:25｜SAC：通过回放缓冲区进行离策略学习",
+        "status": "retained"
+      },
+      {
+        "timestamp": "48:05",
+        "line": 366,
+        "section": "47:25｜SAC：通过回放缓冲区进行离策略学习",
+        "status": "retained"
+      },
+      {
+        "timestamp": "48:50",
+        "line": 375,
+        "section": "47:25｜SAC：通过回放缓冲区进行离策略学习",
+        "status": "retained"
+      },
+      {
+        "timestamp": "49:25",
+        "line": 382,
+        "section": "49:25｜重参数化与本讲回顾",
+        "status": "retained"
+      },
+      {
+        "timestamp": "49:56",
+        "line": 382,
+        "section": "49:25｜重参数化与本讲回顾",
+        "status": "retained"
+      },
+      {
+        "timestamp": "50:42",
+        "line": 395,
+        "section": "49:25｜重参数化与本讲回顾",
+        "status": "retained"
+      },
+      {
+        "timestamp": "51:24",
+        "line": 395,
+        "section": "49:25｜重参数化与本讲回顾",
+        "status": "retained"
+      },
+      {
+        "timestamp": "52:08",
+        "line": 395,
+        "section": "49:25｜重参数化与本讲回顾",
+        "status": "retained"
+      }
+    ]
+  },
+  "6": {
+    "exists": true,
+    "source_unchanged": true,
+    "source_segments": 90,
+    "retained_segments": 89,
+    "omitted_segments": 1,
+    "missing": [],
+    "extra": [],
+    "duplicated": [],
+    "chars": 12192,
+    "replacement_characters": 0,
+    "math_blocks_even": true,
+    "coverage": [
+      {
+        "timestamp": "00:00",
+        "line": 7,
+        "section": "00:00｜为什么机器人需要生成模型",
+        "status": "retained"
+      },
+      {
+        "timestamp": "00:43",
+        "line": 7,
+        "section": "00:00｜为什么机器人需要生成模型",
+        "status": "retained"
+      },
+      {
+        "timestamp": "01:11",
+        "line": 7,
+        "section": "00:00｜为什么机器人需要生成模型",
+        "status": "retained"
+      },
+      {
+        "timestamp": "01:53",
+        "line": 7,
+        "section": "00:00｜为什么机器人需要生成模型",
+        "status": "retained"
+      },
+      {
+        "timestamp": "02:33",
+        "line": 7,
+        "section": "00:00｜为什么机器人需要生成模型",
+        "status": "retained"
+      },
+      {
+        "timestamp": "03:03",
+        "line": 14,
+        "section": "00:00｜为什么机器人需要生成模型",
+        "status": "retained"
+      },
+      {
+        "timestamp": "03:33",
+        "line": 14,
+        "section": "00:00｜为什么机器人需要生成模型",
+        "status": "retained"
+      },
+      {
+        "timestamp": "04:14",
+        "line": 14,
+        "section": "00:00｜为什么机器人需要生成模型",
+        "status": "retained"
+      },
+      {
+        "timestamp": "04:39",
+        "line": 21,
+        "section": "04:39｜普通自编码器及其不足",
+        "status": "retained"
+      },
+      {
+        "timestamp": "05:06",
+        "line": 21,
+        "section": "04:39｜普通自编码器及其不足",
+        "status": "retained"
+      },
+      {
+        "timestamp": "05:37",
+        "line": 32,
+        "section": "04:39｜普通自编码器及其不足",
+        "status": "retained"
+      },
+      {
+        "timestamp": "06:10",
+        "line": 32,
+        "section": "04:39｜普通自编码器及其不足",
+        "status": "retained"
+      },
+      {
+        "timestamp": "06:40",
+        "line": 41,
+        "section": "06:40｜变分自编码器：从点变成分布",
+        "status": "retained"
+      },
+      {
+        "timestamp": "07:14",
+        "line": 41,
+        "section": "06:40｜变分自编码器：从点变成分布",
+        "status": "retained"
+      },
+      {
+        "timestamp": "07:48",
+        "line": 41,
+        "section": "06:40｜变分自编码器：从点变成分布",
+        "status": "retained"
+      },
+      {
+        "timestamp": "08:29",
+        "line": 41,
+        "section": "06:40｜变分自编码器：从点变成分布",
+        "status": "retained"
+      },
+      {
+        "timestamp": "08:55",
+        "line": 58,
+        "section": "08:55｜重参数化为何能传递更有用的梯度",
+        "status": "retained"
+      },
+      {
+        "timestamp": "09:23",
+        "line": 58,
+        "section": "08:55｜重参数化为何能传递更有用的梯度",
+        "status": "retained"
+      },
+      {
+        "timestamp": "09:58",
+        "line": 58,
+        "section": "08:55｜重参数化为何能传递更有用的梯度",
+        "status": "retained"
+      },
+      {
+        "timestamp": "10:39",
+        "line": 68,
+        "section": "08:55｜重参数化为何能传递更有用的梯度",
+        "status": "retained"
+      },
+      {
+        "timestamp": "11:17",
+        "line": 68,
+        "section": "08:55｜重参数化为何能传递更有用的梯度",
+        "status": "retained"
+      },
+      {
+        "timestamp": "11:49",
+        "line": 79,
+        "section": "08:55｜重参数化为何能传递更有用的梯度",
+        "status": "retained"
+      },
+      {
+        "timestamp": "12:15",
+        "line": 79,
+        "section": "08:55｜重参数化为何能传递更有用的梯度",
+        "status": "retained"
+      },
+      {
+        "timestamp": "13:09",
+        "line": 79,
+        "section": "08:55｜重参数化为何能传递更有用的梯度",
+        "status": "retained"
+      },
+      {
+        "timestamp": "13:40",
+        "line": 91,
+        "section": "08:55｜重参数化为何能传递更有用的梯度",
+        "status": "retained"
+      },
+      {
+        "timestamp": "14:13",
+        "line": 96,
+        "section": "14:13｜后验塌缩与先验失配",
+        "status": "retained"
+      },
+      {
+        "timestamp": "14:54",
+        "line": 96,
+        "section": "14:13｜后验塌缩与先验失配",
+        "status": "retained"
+      },
+      {
+        "timestamp": "15:30",
+        "line": 96,
+        "section": "14:13｜后验塌缩与先验失配",
+        "status": "retained"
+      },
+      {
+        "timestamp": "15:58",
+        "line": 105,
+        "section": "15:58｜VQ-VAE 与直通估计器",
+        "status": "retained"
+      },
+      {
+        "timestamp": "16:27",
+        "line": 105,
+        "section": "15:58｜VQ-VAE 与直通估计器",
+        "status": "retained"
+      },
+      {
+        "timestamp": "16:58",
+        "line": 105,
+        "section": "15:58｜VQ-VAE 与直通估计器",
+        "status": "retained"
+      },
+      {
+        "timestamp": "17:33",
+        "line": 123,
+        "section": "15:58｜VQ-VAE 与直通估计器",
+        "status": "retained"
+      },
+      {
+        "timestamp": "18:04",
+        "line": 123,
+        "section": "15:58｜VQ-VAE 与直通估计器",
+        "status": "retained"
+      },
+      {
+        "timestamp": "18:28",
+        "line": 123,
+        "section": "15:58｜VQ-VAE 与直通估计器",
+        "status": "retained"
+      },
+      {
+        "timestamp": "19:05",
+        "line": 138,
+        "section": "19:05｜码本学习与两阶段生成",
+        "status": "retained"
+      },
+      {
+        "timestamp": "19:29",
+        "line": 138,
+        "section": "19:05｜码本学习与两阶段生成",
+        "status": "retained"
+      },
+      {
+        "timestamp": "20:05",
+        "line": 152,
+        "section": "19:05｜码本学习与两阶段生成",
+        "status": "retained"
+      },
+      {
+        "timestamp": "20:31",
+        "line": 152,
+        "section": "19:05｜码本学习与两阶段生成",
+        "status": "retained"
+      },
+      {
+        "timestamp": "20:52",
+        "line": 152,
+        "section": "19:05｜码本学习与两阶段生成",
+        "status": "retained"
+      },
+      {
+        "timestamp": "21:34",
+        "line": 163,
+        "section": "19:05｜码本学习与两阶段生成",
+        "status": "retained"
+      },
+      {
+        "timestamp": "22:11",
+        "line": 163,
+        "section": "19:05｜码本学习与两阶段生成",
+        "status": "retained"
+      },
+      {
+        "timestamp": "22:42",
+        "line": 163,
+        "section": "19:05｜码本学习与两阶段生成",
+        "status": "retained"
+      },
+      {
+        "timestamp": "23:18",
+        "line": 172,
+        "section": "23:18｜离散潜在表示在机器人学习中的用途",
+        "status": "retained"
+      },
+      {
+        "timestamp": "24:12",
+        "line": 182,
+        "section": "24:12｜扩散模型：把生成拆成许多小修正",
+        "status": "retained"
+      },
+      {
+        "timestamp": "24:48",
+        "line": 182,
+        "section": "24:12｜扩散模型：把生成拆成许多小修正",
+        "status": "retained"
+      },
+      {
+        "timestamp": "25:17",
+        "line": 182,
+        "section": "24:12｜扩散模型：把生成拆成许多小修正",
+        "status": "retained"
+      },
+      {
+        "timestamp": "25:44",
+        "line": 189,
+        "section": "24:12｜扩散模型：把生成拆成许多小修正",
+        "status": "retained"
+      },
+      {
+        "timestamp": "26:13",
+        "line": 189,
+        "section": "24:12｜扩散模型：把生成拆成许多小修正",
+        "status": "retained"
+      },
+      {
+        "timestamp": "26:47",
+        "line": 200,
+        "section": "24:12｜扩散模型：把生成拆成许多小修正",
+        "status": "retained"
+      },
+      {
+        "timestamp": "27:15",
+        "line": 200,
+        "section": "24:12｜扩散模型：把生成拆成许多小修正",
+        "status": "retained"
+      },
+      {
+        "timestamp": "27:51",
+        "line": 200,
+        "section": "24:12｜扩散模型：把生成拆成许多小修正",
+        "status": "retained"
+      },
+      {
+        "timestamp": "28:30",
+        "line": 207,
+        "section": "28:30｜扩散的变分目标与高效加噪",
+        "status": "retained"
+      },
+      {
+        "timestamp": "29:04",
+        "line": 207,
+        "section": "28:30｜扩散的变分目标与高效加噪",
+        "status": "retained"
+      },
+      {
+        "timestamp": "29:42",
+        "line": 207,
+        "section": "28:30｜扩散的变分目标与高效加噪",
+        "status": "retained"
+      },
+      {
+        "timestamp": "30:27",
+        "line": 220,
+        "section": "28:30｜扩散的变分目标与高效加噪",
+        "status": "retained"
+      },
+      {
+        "timestamp": "31:00",
+        "line": 220,
+        "section": "28:30｜扩散的变分目标与高效加噪",
+        "status": "retained"
+      },
+      {
+        "timestamp": "31:49",
+        "line": 220,
+        "section": "28:30｜扩散的变分目标与高效加噪",
+        "status": "retained"
+      },
+      {
+        "timestamp": "32:28",
+        "line": 249,
+        "section": "32:28｜DDPM 与 DDIM 采样",
+        "status": "retained"
+      },
+      {
+        "timestamp": "33:18",
+        "line": 249,
+        "section": "32:28｜DDPM 与 DDIM 采样",
+        "status": "retained"
+      },
+      {
+        "timestamp": "33:48",
+        "line": 249,
+        "section": "32:28｜DDPM 与 DDIM 采样",
+        "status": "retained"
+      },
+      {
+        "timestamp": "34:20",
+        "line": 266,
+        "section": "32:28｜DDPM 与 DDIM 采样",
+        "status": "retained"
+      },
+      {
+        "timestamp": "34:46",
+        "line": 266,
+        "section": "32:28｜DDPM 与 DDIM 采样",
+        "status": "retained"
+      },
+      {
+        "timestamp": "35:15",
+        "line": 266,
+        "section": "32:28｜DDPM 与 DDIM 采样",
+        "status": "retained"
+      },
+      {
+        "timestamp": "36:06",
+        "line": 288,
+        "section": "36:06｜条件生成与无分类器引导",
+        "status": "retained"
+      },
+      {
+        "timestamp": "36:43",
+        "line": 288,
+        "section": "36:06｜条件生成与无分类器引导",
+        "status": "retained"
+      },
+      {
+        "timestamp": "37:27",
+        "line": 295,
+        "section": "36:06｜条件生成与无分类器引导",
+        "status": "retained"
+      },
+      {
+        "timestamp": "37:57",
+        "line": 295,
+        "section": "36:06｜条件生成与无分类器引导",
+        "status": "retained"
+      },
+      {
+        "timestamp": "38:20",
+        "line": 295,
+        "section": "36:06｜条件生成与无分类器引导",
+        "status": "retained"
+      },
+      {
+        "timestamp": "38:50",
+        "line": 311,
+        "section": "38:50｜Diffusion Policy 与机器人动作序列",
+        "status": "retained"
+      },
+      {
+        "timestamp": "39:17",
+        "line": 311,
+        "section": "38:50｜Diffusion Policy 与机器人动作序列",
+        "status": "retained"
+      },
+      {
+        "timestamp": "39:54",
+        "line": 311,
+        "section": "38:50｜Diffusion Policy 与机器人动作序列",
+        "status": "retained"
+      },
+      {
+        "timestamp": "40:16",
+        "line": 318,
+        "section": "38:50｜Diffusion Policy 与机器人动作序列",
+        "status": "retained"
+      },
+      {
+        "timestamp": "40:49",
+        "line": 318,
+        "section": "38:50｜Diffusion Policy 与机器人动作序列",
+        "status": "retained"
+      },
+      {
+        "timestamp": "41:16",
+        "line": 325,
+        "section": "38:50｜Diffusion Policy 与机器人动作序列",
+        "status": "retained"
+      },
+      {
+        "timestamp": "41:53",
+        "line": 325,
+        "section": "38:50｜Diffusion Policy 与机器人动作序列",
+        "status": "retained"
+      },
+      {
+        "timestamp": "42:35",
+        "line": 325,
+        "section": "38:50｜Diffusion Policy 与机器人动作序列",
+        "status": "retained"
+      },
+      {
+        "timestamp": "43:14",
+        "line": 325,
+        "section": "38:50｜Diffusion Policy 与机器人动作序列",
+        "status": "retained"
+      },
+      {
+        "timestamp": "43:41",
+        "line": 334,
+        "section": "43:41｜流匹配：学习从噪声到数据的速度场",
+        "status": "retained"
+      },
+      {
+        "timestamp": "44:18",
+        "line": 334,
+        "section": "43:41｜流匹配：学习从噪声到数据的速度场",
+        "status": "retained"
+      },
+      {
+        "timestamp": "44:47",
+        "line": 334,
+        "section": "43:41｜流匹配：学习从噪声到数据的速度场",
+        "status": "retained"
+      },
+      {
+        "timestamp": "45:28",
+        "line": 360,
+        "section": "43:41｜流匹配：学习从噪声到数据的速度场",
+        "status": "retained"
+      },
+      {
+        "timestamp": "45:59",
+        "line": 360,
+        "section": "43:41｜流匹配：学习从噪声到数据的速度场",
+        "status": "retained"
+      },
+      {
+        "timestamp": "46:25",
+        "line": 367,
+        "section": "46:25｜Rectified Flow 与 π₀",
+        "status": "retained"
+      },
+      {
+        "timestamp": "46:54",
+        "line": 367,
+        "section": "46:25｜Rectified Flow 与 π₀",
+        "status": "retained"
+      },
+      {
+        "timestamp": "47:42",
+        "line": 367,
+        "section": "46:25｜Rectified Flow 与 π₀",
+        "status": "retained"
+      },
+      {
+        "timestamp": "48:20",
+        "line": 381,
+        "section": "46:25｜Rectified Flow 与 π₀",
+        "status": "retained"
+      },
+      {
+        "timestamp": "48:55",
+        "line": 386,
+        "section": "48:55｜三类生成方法的关系",
+        "status": "retained"
+      },
+      {
+        "timestamp": "49:40",
+        "line": 386,
+        "section": "48:55｜三类生成方法的关系",
+        "status": "retained"
+      },
+      {
+        "timestamp": "50:28",
+        "line": 386,
+        "section": "48:55｜三类生成方法的关系",
+        "status": "retained"
+      },
+      {
+        "timestamp": "50:55",
+        "line": 395,
+        "status": "omitted",
+        "reason": "仅宣布转入论文讨论，无新增讲解"
+      }
+    ]
+  },
+  "7": {
+    "exists": true,
+    "source_unchanged": true,
+    "source_segments": 94,
+    "retained_segments": 94,
+    "omitted_segments": 0,
+    "missing": [],
+    "extra": [],
+    "duplicated": [],
+    "chars": 11095,
+    "replacement_characters": 0,
+    "math_blocks_even": true,
+    "coverage": [
+      {
+        "timestamp": "00:00",
+        "line": 7,
+        "section": "00:00｜反应式策略的两个问题",
+        "status": "retained"
+      },
+      {
+        "timestamp": "00:31",
+        "line": 7,
+        "section": "00:00｜反应式策略的两个问题",
+        "status": "retained"
+      },
+      {
+        "timestamp": "01:17",
+        "line": 7,
+        "section": "00:00｜反应式策略的两个问题",
+        "status": "retained"
+      },
+      {
+        "timestamp": "01:54",
+        "line": 7,
+        "section": "00:00｜反应式策略的两个问题",
+        "status": "retained"
+      },
+      {
+        "timestamp": "02:17",
+        "line": 14,
+        "section": "00:00｜反应式策略的两个问题",
+        "status": "retained"
+      },
+      {
+        "timestamp": "02:43",
+        "line": 14,
+        "section": "00:00｜反应式策略的两个问题",
+        "status": "retained"
+      },
+      {
+        "timestamp": "03:14",
+        "line": 14,
+        "section": "00:00｜反应式策略的两个问题",
+        "status": "retained"
+      },
+      {
+        "timestamp": "03:56",
+        "line": 14,
+        "section": "00:00｜反应式策略的两个问题",
+        "status": "retained"
+      },
+      {
+        "timestamp": "04:44",
+        "line": 28,
+        "section": "04:44｜RNN 的能力与限制",
+        "status": "retained"
+      },
+      {
+        "timestamp": "05:13",
+        "line": 28,
+        "section": "04:44｜RNN 的能力与限制",
+        "status": "retained"
+      },
+      {
+        "timestamp": "05:50",
+        "line": 28,
+        "section": "04:44｜RNN 的能力与限制",
+        "status": "retained"
+      },
+      {
+        "timestamp": "06:19",
+        "line": 45,
+        "section": "06:19｜注意力作为可微检索",
+        "status": "retained"
+      },
+      {
+        "timestamp": "06:48",
+        "line": 45,
+        "section": "06:19｜注意力作为可微检索",
+        "status": "retained"
+      },
+      {
+        "timestamp": "07:25",
+        "line": 45,
+        "section": "06:19｜注意力作为可微检索",
+        "status": "retained"
+      },
+      {
+        "timestamp": "07:55",
+        "line": 52,
+        "section": "06:19｜注意力作为可微检索",
+        "status": "retained"
+      },
+      {
+        "timestamp": "08:41",
+        "line": 52,
+        "section": "06:19｜注意力作为可微检索",
+        "status": "retained"
+      },
+      {
+        "timestamp": "09:16",
+        "line": 65,
+        "section": "09:16｜位置编码：让模型知道顺序",
+        "status": "retained"
+      },
+      {
+        "timestamp": "09:52",
+        "line": 65,
+        "section": "09:16｜位置编码：让模型知道顺序",
+        "status": "retained"
+      },
+      {
+        "timestamp": "10:17",
+        "line": 65,
+        "section": "09:16｜位置编码：让模型知道顺序",
+        "status": "retained"
+      },
+      {
+        "timestamp": "10:44",
+        "line": 65,
+        "section": "09:16｜位置编码：让模型知道顺序",
+        "status": "retained"
+      },
+      {
+        "timestamp": "11:10",
+        "line": 74,
+        "section": "11:10｜原始 Transformer 与教师强制",
+        "status": "retained"
+      },
+      {
+        "timestamp": "11:44",
+        "line": 74,
+        "section": "11:10｜原始 Transformer 与教师强制",
+        "status": "retained"
+      },
+      {
+        "timestamp": "12:16",
+        "line": 74,
+        "section": "11:10｜原始 Transformer 与教师强制",
+        "status": "retained"
+      },
+      {
+        "timestamp": "12:51",
+        "line": 83,
+        "section": "11:10｜原始 Transformer 与教师强制",
+        "status": "retained"
+      },
+      {
+        "timestamp": "13:21",
+        "line": 83,
+        "section": "11:10｜原始 Transformer 与教师强制",
+        "status": "retained"
+      },
+      {
+        "timestamp": "13:49",
+        "line": 95,
+        "section": "13:49｜语言词元化与 BPE",
+        "status": "retained"
+      },
+      {
+        "timestamp": "14:21",
+        "line": 95,
+        "section": "13:49｜语言词元化与 BPE",
+        "status": "retained"
+      },
+      {
+        "timestamp": "15:03",
+        "line": 95,
+        "section": "13:49｜语言词元化与 BPE",
+        "status": "retained"
+      },
+      {
+        "timestamp": "15:28",
+        "line": 102,
+        "section": "13:49｜语言词元化与 BPE",
+        "status": "retained"
+      },
+      {
+        "timestamp": "15:51",
+        "line": 102,
+        "section": "13:49｜语言词元化与 BPE",
+        "status": "retained"
+      },
+      {
+        "timestamp": "16:32",
+        "line": 102,
+        "section": "13:49｜语言词元化与 BPE",
+        "status": "retained"
+      },
+      {
+        "timestamp": "17:01",
+        "line": 102,
+        "section": "13:49｜语言词元化与 BPE",
+        "status": "retained"
+      },
+      {
+        "timestamp": "17:27",
+        "line": 102,
+        "section": "13:49｜语言词元化与 BPE",
+        "status": "retained"
+      },
+      {
+        "timestamp": "18:11",
+        "line": 116,
+        "section": "18:11｜大语言模型的结构与效率改进",
+        "status": "retained"
+      },
+      {
+        "timestamp": "18:44",
+        "line": 116,
+        "section": "18:11｜大语言模型的结构与效率改进",
+        "status": "retained"
+      },
+      {
+        "timestamp": "19:12",
+        "line": 121,
+        "section": "18:11｜大语言模型的结构与效率改进",
+        "status": "retained"
+      },
+      {
+        "timestamp": "19:46",
+        "line": 121,
+        "section": "18:11｜大语言模型的结构与效率改进",
+        "status": "retained"
+      },
+      {
+        "timestamp": "20:28",
+        "line": 128,
+        "section": "20:28｜规模带来的能力与“苦涩的教训”",
+        "status": "retained"
+      },
+      {
+        "timestamp": "21:02",
+        "line": 128,
+        "section": "20:28｜规模带来的能力与“苦涩的教训”",
+        "status": "retained"
+      },
+      {
+        "timestamp": "21:46",
+        "line": 128,
+        "section": "20:28｜规模带来的能力与“苦涩的教训”",
+        "status": "retained"
+      },
+      {
+        "timestamp": "22:17",
+        "line": 137,
+        "section": "20:28｜规模带来的能力与“苦涩的教训”",
+        "status": "retained"
+      },
+      {
+        "timestamp": "22:55",
+        "line": 137,
+        "section": "20:28｜规模带来的能力与“苦涩的教训”",
+        "status": "retained"
+      },
+      {
+        "timestamp": "23:37",
+        "line": 144,
+        "section": "23:37｜计算最优缩放与训练、推理成本的区别",
+        "status": "retained"
+      },
+      {
+        "timestamp": "24:05",
+        "line": 144,
+        "section": "23:37｜计算最优缩放与训练、推理成本的区别",
+        "status": "retained"
+      },
+      {
+        "timestamp": "24:49",
+        "line": 144,
+        "section": "23:37｜计算最优缩放与训练、推理成本的区别",
+        "status": "retained"
+      },
+      {
+        "timestamp": "25:24",
+        "line": 151,
+        "section": "23:37｜计算最优缩放与训练、推理成本的区别",
+        "status": "retained"
+      },
+      {
+        "timestamp": "25:50",
+        "line": 151,
+        "section": "23:37｜计算最优缩放与训练、推理成本的区别",
+        "status": "retained"
+      },
+      {
+        "timestamp": "26:37",
+        "line": 156,
+        "section": "23:37｜计算最优缩放与训练、推理成本的区别",
+        "status": "retained"
+      },
+      {
+        "timestamp": "27:22",
+        "line": 156,
+        "section": "23:37｜计算最优缩放与训练、推理成本的区别",
+        "status": "retained"
+      },
+      {
+        "timestamp": "28:09",
+        "line": 163,
+        "section": "28:09｜视觉 Transformer：把图像块当词元",
+        "status": "retained"
+      },
+      {
+        "timestamp": "28:33",
+        "line": 163,
+        "section": "28:09｜视觉 Transformer：把图像块当词元",
+        "status": "retained"
+      },
+      {
+        "timestamp": "29:02",
+        "line": 163,
+        "section": "28:09｜视觉 Transformer：把图像块当词元",
+        "status": "retained"
+      },
+      {
+        "timestamp": "29:45",
+        "line": 172,
+        "section": "29:45｜CLIP：对齐图像与语言",
+        "status": "retained"
+      },
+      {
+        "timestamp": "30:27",
+        "line": 172,
+        "section": "29:45｜CLIP：对齐图像与语言",
+        "status": "retained"
+      },
+      {
+        "timestamp": "30:59",
+        "line": 172,
+        "section": "29:45｜CLIP：对齐图像与语言",
+        "status": "retained"
+      },
+      {
+        "timestamp": "31:46",
+        "line": 172,
+        "section": "29:45｜CLIP：对齐图像与语言",
+        "status": "retained"
+      },
+      {
+        "timestamp": "32:35",
+        "line": 181,
+        "section": "32:35｜LLaVA 与 Flamingo：两种视觉融合方式",
+        "status": "retained"
+      },
+      {
+        "timestamp": "33:09",
+        "line": 181,
+        "section": "32:35｜LLaVA 与 Flamingo：两种视觉融合方式",
+        "status": "retained"
+      },
+      {
+        "timestamp": "33:40",
+        "line": 188,
+        "section": "32:35｜LLaVA 与 Flamingo：两种视觉融合方式",
+        "status": "retained"
+      },
+      {
+        "timestamp": "34:09",
+        "line": 188,
+        "section": "32:35｜LLaVA 与 Flamingo：两种视觉融合方式",
+        "status": "retained"
+      },
+      {
+        "timestamp": "34:51",
+        "line": 188,
+        "section": "32:35｜LLaVA 与 Flamingo：两种视觉融合方式",
+        "status": "retained"
+      },
+      {
+        "timestamp": "35:29",
+        "line": 197,
+        "section": "35:29｜原生多模态模型及结构取舍",
+        "status": "retained"
+      },
+      {
+        "timestamp": "35:51",
+        "line": 197,
+        "section": "35:29｜原生多模态模型及结构取舍",
+        "status": "retained"
+      },
+      {
+        "timestamp": "36:31",
+        "line": 197,
+        "section": "35:29｜原生多模态模型及结构取舍",
+        "status": "retained"
+      },
+      {
+        "timestamp": "37:05",
+        "line": 202,
+        "section": "35:29｜原生多模态模型及结构取舍",
+        "status": "retained"
+      },
+      {
+        "timestamp": "37:50",
+        "line": 202,
+        "section": "35:29｜原生多模态模型及结构取舍",
+        "status": "retained"
+      },
+      {
+        "timestamp": "38:25",
+        "line": 202,
+        "section": "35:29｜原生多模态模型及结构取舍",
+        "status": "retained"
+      },
+      {
+        "timestamp": "38:48",
+        "line": 211,
+        "section": "38:48｜把机器人动作也变成词元",
+        "status": "retained"
+      },
+      {
+        "timestamp": "39:30",
+        "line": 211,
+        "section": "38:48｜把机器人动作也变成词元",
+        "status": "retained"
+      },
+      {
+        "timestamp": "40:09",
+        "line": 211,
+        "section": "38:48｜把机器人动作也变成词元",
+        "status": "retained"
+      },
+      {
+        "timestamp": "40:53",
+        "line": 218,
+        "section": "38:48｜把机器人动作也变成词元",
+        "status": "retained"
+      },
+      {
+        "timestamp": "41:20",
+        "line": 218,
+        "section": "38:48｜把机器人动作也变成词元",
+        "status": "retained"
+      },
+      {
+        "timestamp": "41:45",
+        "line": 218,
+        "section": "38:48｜把机器人动作也变成词元",
+        "status": "retained"
+      },
+      {
+        "timestamp": "42:15",
+        "line": 218,
+        "section": "38:48｜把机器人动作也变成词元",
+        "status": "retained"
+      },
+      {
+        "timestamp": "42:57",
+        "line": 231,
+        "section": "42:57｜动作分块与时间集成",
+        "status": "retained"
+      },
+      {
+        "timestamp": "43:20",
+        "line": 231,
+        "section": "42:57｜动作分块与时间集成",
+        "status": "retained"
+      },
+      {
+        "timestamp": "44:03",
+        "line": 231,
+        "section": "42:57｜动作分块与时间集成",
+        "status": "retained"
+      },
+      {
+        "timestamp": "44:37",
+        "line": 238,
+        "section": "42:57｜动作分块与时间集成",
+        "status": "retained"
+      },
+      {
+        "timestamp": "45:08",
+        "line": 238,
+        "section": "42:57｜动作分块与时间集成",
+        "status": "retained"
+      },
+      {
+        "timestamp": "45:32",
+        "line": 245,
+        "section": "45:32｜ACT：高频双臂精细操作",
+        "status": "retained"
+      },
+      {
+        "timestamp": "46:19",
+        "line": 245,
+        "section": "45:32｜ACT：高频双臂精细操作",
+        "status": "retained"
+      },
+      {
+        "timestamp": "47:06",
+        "line": 256,
+        "section": "47:06｜高频动作为什么不能朴素逐步词元化",
+        "status": "retained"
+      },
+      {
+        "timestamp": "47:29",
+        "line": 256,
+        "section": "47:06｜高频动作为什么不能朴素逐步词元化",
+        "status": "retained"
+      },
+      {
+        "timestamp": "48:08",
+        "line": 256,
+        "section": "47:06｜高频动作为什么不能朴素逐步词元化",
+        "status": "retained"
+      },
+      {
+        "timestamp": "48:41",
+        "line": 263,
+        "section": "47:06｜高频动作为什么不能朴素逐步词元化",
+        "status": "retained"
+      },
+      {
+        "timestamp": "49:32",
+        "line": 263,
+        "section": "47:06｜高频动作为什么不能朴素逐步词元化",
+        "status": "retained"
+      },
+      {
+        "timestamp": "50:15",
+        "line": 270,
+        "section": "50:15｜FAST：频域压缩加 BPE",
+        "status": "retained"
+      },
+      {
+        "timestamp": "51:11",
+        "line": 270,
+        "section": "50:15｜FAST：频域压缩加 BPE",
+        "status": "retained"
+      },
+      {
+        "timestamp": "51:48",
+        "line": 270,
+        "section": "50:15｜FAST：频域压缩加 BPE",
+        "status": "retained"
+      },
+      {
+        "timestamp": "52:19",
+        "line": 277,
+        "section": "50:15｜FAST：频域压缩加 BPE",
+        "status": "retained"
+      },
+      {
+        "timestamp": "53:03",
+        "line": 277,
+        "section": "50:15｜FAST：频域压缩加 BPE",
+        "status": "retained"
+      },
+      {
+        "timestamp": "53:52",
+        "line": 286,
+        "section": "53:52｜本讲的统一思路",
+        "status": "retained"
+      },
+      {
+        "timestamp": "54:34",
+        "line": 286,
+        "section": "53:52｜本讲的统一思路",
+        "status": "retained"
+      },
+      {
+        "timestamp": "54:56",
+        "line": 286,
+        "section": "53:52｜本讲的统一思路",
+        "status": "retained"
+      }
+    ]
+  },
+  "8": {
+    "exists": true,
+    "source_unchanged": true,
+    "source_segments": 115,
+    "retained_segments": 114,
+    "omitted_segments": 1,
+    "missing": [],
+    "extra": [],
+    "duplicated": [],
+    "chars": 12307,
+    "replacement_characters": 0,
+    "math_blocks_even": true,
+    "coverage": [
+      {
+        "timestamp": "00:00",
+        "line": 7,
+        "section": "00:00｜期中反馈与课程调整",
+        "status": "retained"
+      },
+      {
+        "timestamp": "00:44",
+        "line": 7,
+        "section": "00:00｜期中反馈与课程调整",
+        "status": "retained"
+      },
+      {
+        "timestamp": "01:13",
+        "line": 7,
+        "section": "00:00｜期中反馈与课程调整",
+        "status": "retained"
+      },
+      {
+        "timestamp": "02:00",
+        "line": 7,
+        "section": "00:00｜期中反馈与课程调整",
+        "status": "retained"
+      },
+      {
+        "timestamp": "02:44",
+        "line": 16,
+        "section": "02:44｜小组项目、演示日与算力",
+        "status": "retained"
+      },
+      {
+        "timestamp": "03:35",
+        "line": 16,
+        "section": "02:44｜小组项目、演示日与算力",
+        "status": "retained"
+      },
+      {
+        "timestamp": "04:27",
+        "line": 16,
+        "section": "02:44｜小组项目、演示日与算力",
+        "status": "retained"
+      },
+      {
+        "timestamp": "04:58",
+        "line": 16,
+        "section": "02:44｜小组项目、演示日与算力",
+        "status": "retained"
+      },
+      {
+        "timestamp": "06:03",
+        "line": 25,
+        "section": "06:03｜五类项目的任务与评价",
+        "status": "retained"
+      },
+      {
+        "timestamp": "06:41",
+        "line": 25,
+        "section": "06:03｜五类项目的任务与评价",
+        "status": "retained"
+      },
+      {
+        "timestamp": "07:12",
+        "line": 30,
+        "section": "06:03｜五类项目的任务与评价",
+        "status": "retained"
+      },
+      {
+        "timestamp": "08:00",
+        "line": 30,
+        "section": "06:03｜五类项目的任务与评价",
+        "status": "retained"
+      },
+      {
+        "timestamp": "08:33",
+        "line": 35,
+        "section": "06:03｜五类项目的任务与评价",
+        "status": "retained"
+      },
+      {
+        "timestamp": "09:17",
+        "line": 35,
+        "section": "06:03｜五类项目的任务与评价",
+        "status": "retained"
+      },
+      {
+        "timestamp": "09:49",
+        "line": 40,
+        "section": "06:03｜五类项目的任务与评价",
+        "status": "retained"
+      },
+      {
+        "timestamp": "10:35",
+        "line": 40,
+        "section": "06:03｜五类项目的任务与评价",
+        "status": "retained"
+      },
+      {
+        "timestamp": "11:00",
+        "line": 40,
+        "section": "06:03｜五类项目的任务与评价",
+        "status": "retained"
+      },
+      {
+        "timestamp": "11:31",
+        "line": 47,
+        "section": "06:03｜五类项目的任务与评价",
+        "status": "retained"
+      },
+      {
+        "timestamp": "12:05",
+        "line": 47,
+        "section": "06:03｜五类项目的任务与评价",
+        "status": "retained"
+      },
+      {
+        "timestamp": "13:02",
+        "line": 54,
+        "section": "13:02｜从棒球击球理解预测的作用",
+        "status": "retained"
+      },
+      {
+        "timestamp": "13:31",
+        "line": 54,
+        "section": "13:02｜从棒球击球理解预测的作用",
+        "status": "retained"
+      },
+      {
+        "timestamp": "14:10",
+        "line": 54,
+        "section": "13:02｜从棒球击球理解预测的作用",
+        "status": "retained"
+      },
+      {
+        "timestamp": "14:45",
+        "line": 63,
+        "section": "14:45｜世界模型与策略、物理模拟器的区别",
+        "status": "retained"
+      },
+      {
+        "timestamp": "15:09",
+        "line": 63,
+        "section": "14:45｜世界模型与策略、物理模拟器的区别",
+        "status": "retained"
+      },
+      {
+        "timestamp": "16:02",
+        "line": 63,
+        "section": "14:45｜世界模型与策略、物理模拟器的区别",
+        "status": "retained"
+      },
+      {
+        "timestamp": "16:38",
+        "line": 63,
+        "section": "14:45｜世界模型与策略、物理模拟器的区别",
+        "status": "retained"
+      },
+      {
+        "timestamp": "17:24",
+        "line": 70,
+        "section": "14:45｜世界模型与策略、物理模拟器的区别",
+        "status": "retained"
+      },
+      {
+        "timestamp": "18:11",
+        "line": 70,
+        "section": "14:45｜世界模型与策略、物理模拟器的区别",
+        "status": "retained"
+      },
+      {
+        "timestamp": "18:53",
+        "line": 70,
+        "section": "14:45｜世界模型与策略、物理模拟器的区别",
+        "status": "retained"
+      },
+      {
+        "timestamp": "19:19",
+        "line": 77,
+        "section": "14:45｜世界模型与策略、物理模拟器的区别",
+        "status": "retained"
+      },
+      {
+        "timestamp": "19:58",
+        "line": 77,
+        "section": "14:45｜世界模型与策略、物理模拟器的区别",
+        "status": "retained"
+      },
+      {
+        "timestamp": "20:46",
+        "line": 90,
+        "section": "20:46｜像素空间动作条件模型与视觉 MPC",
+        "status": "retained"
+      },
+      {
+        "timestamp": "21:22",
+        "line": 90,
+        "section": "20:46｜像素空间动作条件模型与视觉 MPC",
+        "status": "retained"
+      },
+      {
+        "timestamp": "22:04",
+        "line": 95,
+        "section": "20:46｜像素空间动作条件模型与视觉 MPC",
+        "status": "retained"
+      },
+      {
+        "timestamp": "22:46",
+        "line": 95,
+        "section": "20:46｜像素空间动作条件模型与视觉 MPC",
+        "status": "retained"
+      },
+      {
+        "timestamp": "23:16",
+        "line": 95,
+        "section": "20:46｜像素空间动作条件模型与视觉 MPC",
+        "status": "retained"
+      },
+      {
+        "timestamp": "23:45",
+        "line": 102,
+        "section": "20:46｜像素空间动作条件模型与视觉 MPC",
+        "status": "retained"
+      },
+      {
+        "timestamp": "24:09",
+        "line": 102,
+        "section": "20:46｜像素空间动作条件模型与视觉 MPC",
+        "status": "retained"
+      },
+      {
+        "timestamp": "24:58",
+        "line": 109,
+        "section": "24:58｜在潜在空间中想象与学习",
+        "status": "retained"
+      },
+      {
+        "timestamp": "25:27",
+        "line": 109,
+        "section": "24:58｜在潜在空间中想象与学习",
+        "status": "retained"
+      },
+      {
+        "timestamp": "25:56",
+        "line": 109,
+        "section": "24:58｜在潜在空间中想象与学习",
+        "status": "retained"
+      },
+      {
+        "timestamp": "26:27",
+        "line": 109,
+        "section": "24:58｜在潜在空间中想象与学习",
+        "status": "retained"
+      },
+      {
+        "timestamp": "26:56",
+        "line": 118,
+        "section": "26:56｜World Models：视觉、记忆与控制器",
+        "status": "retained"
+      },
+      {
+        "timestamp": "27:24",
+        "line": 118,
+        "section": "26:56｜World Models：视觉、记忆与控制器",
+        "status": "retained"
+      },
+      {
+        "timestamp": "27:53",
+        "line": 118,
+        "section": "26:56｜World Models：视觉、记忆与控制器",
+        "status": "retained"
+      },
+      {
+        "timestamp": "28:21",
+        "line": 118,
+        "section": "26:56｜World Models：视觉、记忆与控制器",
+        "status": "retained"
+      },
+      {
+        "timestamp": "29:04",
+        "line": 127,
+        "section": "26:56｜World Models：视觉、记忆与控制器",
+        "status": "retained"
+      },
+      {
+        "timestamp": "29:38",
+        "line": 127,
+        "section": "26:56｜World Models：视觉、记忆与控制器",
+        "status": "retained"
+      },
+      {
+        "timestamp": "30:17",
+        "line": 132,
+        "section": "26:56｜World Models：视觉、记忆与控制器",
+        "status": "retained"
+      },
+      {
+        "timestamp": "30:51",
+        "line": 132,
+        "section": "26:56｜World Models：视觉、记忆与控制器",
+        "status": "retained"
+      },
+      {
+        "timestamp": "31:21",
+        "line": 137,
+        "section": "26:56｜World Models：视觉、记忆与控制器",
+        "status": "retained"
+      },
+      {
+        "timestamp": "31:59",
+        "line": 137,
+        "section": "26:56｜World Models：视觉、记忆与控制器",
+        "status": "retained"
+      },
+      {
+        "timestamp": "32:28",
+        "line": 137,
+        "section": "26:56｜World Models：视觉、记忆与控制器",
+        "status": "retained"
+      },
+      {
+        "timestamp": "33:08",
+        "line": 144,
+        "section": "33:08｜RSSM：共同学习记忆、先验与后验",
+        "status": "retained"
+      },
+      {
+        "timestamp": "33:36",
+        "line": 144,
+        "section": "33:08｜RSSM：共同学习记忆、先验与后验",
+        "status": "retained"
+      },
+      {
+        "timestamp": "34:04",
+        "line": 144,
+        "section": "33:08｜RSSM：共同学习记忆、先验与后验",
+        "status": "retained"
+      },
+      {
+        "timestamp": "35:04",
+        "line": 149,
+        "section": "33:08｜RSSM：共同学习记忆、先验与后验",
+        "status": "retained"
+      },
+      {
+        "timestamp": "35:40",
+        "line": 149,
+        "section": "33:08｜RSSM：共同学习记忆、先验与后验",
+        "status": "retained"
+      },
+      {
+        "timestamp": "36:28",
+        "line": 160,
+        "section": "33:08｜RSSM：共同学习记忆、先验与后验",
+        "status": "retained"
+      },
+      {
+        "timestamp": "36:54",
+        "line": 160,
+        "section": "33:08｜RSSM：共同学习记忆、先验与后验",
+        "status": "retained"
+      },
+      {
+        "timestamp": "37:47",
+        "line": 167,
+        "section": "37:47｜从 PlaNet 到 Dreamer 与 DayDreamer",
+        "status": "retained"
+      },
+      {
+        "timestamp": "38:25",
+        "line": 167,
+        "section": "37:47｜从 PlaNet 到 Dreamer 与 DayDreamer",
+        "status": "retained"
+      },
+      {
+        "timestamp": "39:01",
+        "line": 167,
+        "section": "37:47｜从 PlaNet 到 Dreamer 与 DayDreamer",
+        "status": "retained"
+      },
+      {
+        "timestamp": "39:35",
+        "line": 174,
+        "section": "37:47｜从 PlaNet 到 Dreamer 与 DayDreamer",
+        "status": "retained"
+      },
+      {
+        "timestamp": "40:08",
+        "line": 174,
+        "section": "37:47｜从 PlaNet 到 Dreamer 与 DayDreamer",
+        "status": "retained"
+      },
+      {
+        "timestamp": "40:51",
+        "line": 174,
+        "section": "37:47｜从 PlaNet 到 Dreamer 与 DayDreamer",
+        "status": "retained"
+      },
+      {
+        "timestamp": "41:28",
+        "line": 174,
+        "section": "37:47｜从 PlaNet 到 Dreamer 与 DayDreamer",
+        "status": "retained"
+      },
+      {
+        "timestamp": "42:08",
+        "line": 181,
+        "section": "37:47｜从 PlaNet 到 Dreamer 与 DayDreamer",
+        "status": "retained"
+      },
+      {
+        "timestamp": "43:02",
+        "line": 181,
+        "section": "37:47｜从 PlaNet 到 Dreamer 与 DayDreamer",
+        "status": "retained"
+      },
+      {
+        "timestamp": "43:36",
+        "line": 188,
+        "section": "43:36｜Dreamer V4 与更大规模视频数据",
+        "status": "retained"
+      },
+      {
+        "timestamp": "44:15",
+        "line": 188,
+        "section": "43:36｜Dreamer V4 与更大规模视频数据",
+        "status": "retained"
+      },
+      {
+        "timestamp": "44:45",
+        "line": 188,
+        "section": "43:36｜Dreamer V4 与更大规模视频数据",
+        "status": "retained"
+      },
+      {
+        "timestamp": "45:17",
+        "line": 195,
+        "section": "43:36｜Dreamer V4 与更大规模视频数据",
+        "status": "retained"
+      },
+      {
+        "timestamp": "45:56",
+        "line": 195,
+        "section": "43:36｜Dreamer V4 与更大规模视频数据",
+        "status": "retained"
+      },
+      {
+        "timestamp": "46:42",
+        "line": 202,
+        "section": "46:42｜视频词元化：空间、时间与自适应压缩",
+        "status": "retained"
+      },
+      {
+        "timestamp": "47:10",
+        "line": 202,
+        "section": "46:42｜视频词元化：空间、时间与自适应压缩",
+        "status": "retained"
+      },
+      {
+        "timestamp": "47:43",
+        "line": 202,
+        "section": "46:42｜视频词元化：空间、时间与自适应压缩",
+        "status": "retained"
+      },
+      {
+        "timestamp": "48:21",
+        "line": 211,
+        "section": "46:42｜视频词元化：空间、时间与自适应压缩",
+        "status": "retained"
+      },
+      {
+        "timestamp": "48:50",
+        "line": 211,
+        "section": "46:42｜视频词元化：空间、时间与自适应压缩",
+        "status": "retained"
+      },
+      {
+        "timestamp": "49:29",
+        "line": 211,
+        "section": "46:42｜视频词元化：空间、时间与自适应压缩",
+        "status": "retained"
+      },
+      {
+        "timestamp": "50:05",
+        "line": 211,
+        "section": "46:42｜视频词元化：空间、时间与自适应压缩",
+        "status": "retained"
+      },
+      {
+        "timestamp": "50:40",
+        "line": 211,
+        "section": "46:42｜视频词元化：空间、时间与自适应压缩",
+        "status": "retained"
+      },
+      {
+        "timestamp": "51:30",
+        "line": 218,
+        "section": "46:42｜视频词元化：空间、时间与自适应压缩",
+        "status": "retained"
+      },
+      {
+        "timestamp": "52:06",
+        "line": 223,
+        "section": "52:06｜动作是条件还是输出：AC-WM、WAM 与 VAM",
+        "status": "retained"
+      },
+      {
+        "timestamp": "52:36",
+        "line": 223,
+        "section": "52:06｜动作是条件还是输出：AC-WM、WAM 与 VAM",
+        "status": "retained"
+      },
+      {
+        "timestamp": "53:12",
+        "line": 223,
+        "section": "52:06｜动作是条件还是输出：AC-WM、WAM 与 VAM",
+        "status": "retained"
+      },
+      {
+        "timestamp": "53:57",
+        "line": 223,
+        "section": "52:06｜动作是条件还是输出：AC-WM、WAM 与 VAM",
+        "status": "retained"
+      },
+      {
+        "timestamp": "54:34",
+        "line": 223,
+        "section": "52:06｜动作是条件还是输出：AC-WM、WAM 与 VAM",
+        "status": "retained"
+      },
+      {
+        "timestamp": "55:17",
+        "line": 235,
+        "section": "55:17｜为什么采用视频骨干",
+        "status": "retained"
+      },
+      {
+        "timestamp": "56:05",
+        "line": 235,
+        "section": "55:17｜为什么采用视频骨干",
+        "status": "retained"
+      },
+      {
+        "timestamp": "56:57",
+        "line": 235,
+        "section": "55:17｜为什么采用视频骨干",
+        "status": "retained"
+      },
+      {
+        "timestamp": "57:41",
+        "line": 235,
+        "section": "55:17｜为什么采用视频骨干",
+        "status": "retained"
+      },
+      {
+        "timestamp": "58:28",
+        "line": 235,
+        "section": "55:17｜为什么采用视频骨干",
+        "status": "retained"
+      },
+      {
+        "timestamp": "59:07",
+        "line": 244,
+        "section": "59:07｜mimic-video：理想未来实验与部分去噪",
+        "status": "retained"
+      },
+      {
+        "timestamp": "59:45",
+        "line": 244,
+        "section": "59:07｜mimic-video：理想未来实验与部分去噪",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:00:29",
+        "line": 244,
+        "section": "59:07｜mimic-video：理想未来实验与部分去噪",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:01:04",
+        "line": 244,
+        "section": "59:07｜mimic-video：理想未来实验与部分去噪",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:01:34",
+        "line": 251,
+        "section": "59:07｜mimic-video：理想未来实验与部分去噪",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:02:23",
+        "line": 251,
+        "section": "59:07｜mimic-video：理想未来实验与部分去噪",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:03:02",
+        "line": 258,
+        "section": "1:03:02｜DreamZero：联合视频—动作生成与闭环更新",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:03:30",
+        "line": 258,
+        "section": "1:03:02｜DreamZero：联合视频—动作生成与闭环更新",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:04:01",
+        "line": 258,
+        "section": "1:03:02｜DreamZero：联合视频—动作生成与闭环更新",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:04:48",
+        "line": 258,
+        "section": "1:03:02｜DreamZero：联合视频—动作生成与闭环更新",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:05:37",
+        "line": 258,
+        "section": "1:03:02｜DreamZero：联合视频—动作生成与闭环更新",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:06:08",
+        "line": 269,
+        "section": "1:06:08｜不同世界模型路线的取舍",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:06:45",
+        "line": 269,
+        "section": "1:06:08｜不同世界模型路线的取舍",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:07:23",
+        "line": 269,
+        "section": "1:06:08｜不同世界模型路线的取舍",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:08:05",
+        "line": 280,
+        "section": "1:08:05｜JEPA：是否一定要预测像素",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:08:34",
+        "line": 280,
+        "section": "1:08:05｜JEPA：是否一定要预测像素",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:09:05",
+        "line": 280,
+        "section": "1:08:05｜JEPA：是否一定要预测像素",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:09:34",
+        "line": 280,
+        "section": "1:08:05｜JEPA：是否一定要预测像素",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:10:04",
+        "line": 295,
+        "section": "1:08:05｜JEPA：是否一定要预测像素",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:10:41",
+        "line": 295,
+        "section": "1:08:05｜JEPA：是否一定要预测像素",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:11:15",
+        "line": 300,
+        "section": "1:08:05｜JEPA：是否一定要预测像素",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:11:42",
+        "line": 303,
+        "status": "omitted",
+        "reason": "仅致谢，无新增课程信息"
+      }
+    ]
+  },
+  "9": {
+    "exists": true,
+    "source_unchanged": true,
+    "source_segments": 121,
+    "retained_segments": 121,
+    "omitted_segments": 0,
+    "missing": [],
+    "extra": [],
+    "duplicated": [],
+    "chars": 9934,
+    "replacement_characters": 0,
+    "math_blocks_even": true,
+    "coverage": [
+      {
+        "timestamp": "00:00",
+        "line": 7,
+        "section": "00:00｜从专用灵巧策略到通用机器人大脑",
+        "status": "retained"
+      },
+      {
+        "timestamp": "00:34",
+        "line": 7,
+        "section": "00:00｜从专用灵巧策略到通用机器人大脑",
+        "status": "retained"
+      },
+      {
+        "timestamp": "01:00",
+        "line": 7,
+        "section": "00:00｜从专用灵巧策略到通用机器人大脑",
+        "status": "retained"
+      },
+      {
+        "timestamp": "01:35",
+        "line": 7,
+        "section": "00:00｜从专用灵巧策略到通用机器人大脑",
+        "status": "retained"
+      },
+      {
+        "timestamp": "02:17",
+        "line": 7,
+        "section": "00:00｜从专用灵巧策略到通用机器人大脑",
+        "status": "retained"
+      },
+      {
+        "timestamp": "03:00",
+        "line": 16,
+        "section": "00:00｜从专用灵巧策略到通用机器人大脑",
+        "status": "retained"
+      },
+      {
+        "timestamp": "03:40",
+        "line": 16,
+        "section": "00:00｜从专用灵巧策略到通用机器人大脑",
+        "status": "retained"
+      },
+      {
+        "timestamp": "04:19",
+        "line": 16,
+        "section": "00:00｜从专用灵巧策略到通用机器人大脑",
+        "status": "retained"
+      },
+      {
+        "timestamp": "04:57",
+        "line": 23,
+        "section": "04:57｜三项要素：数据、模型与评估",
+        "status": "retained"
+      },
+      {
+        "timestamp": "05:23",
+        "line": 23,
+        "section": "04:57｜三项要素：数据、模型与评估",
+        "status": "retained"
+      },
+      {
+        "timestamp": "06:06",
+        "line": 23,
+        "section": "04:57｜三项要素：数据、模型与评估",
+        "status": "retained"
+      },
+      {
+        "timestamp": "06:32",
+        "line": 23,
+        "section": "04:57｜三项要素：数据、模型与评估",
+        "status": "retained"
+      },
+      {
+        "timestamp": "07:11",
+        "line": 23,
+        "section": "04:57｜三项要素：数据、模型与评估",
+        "status": "retained"
+      },
+      {
+        "timestamp": "07:33",
+        "line": 32,
+        "section": "07:33｜汇集已有机器人数据：Open X-Embodiment",
+        "status": "retained"
+      },
+      {
+        "timestamp": "08:04",
+        "line": 32,
+        "section": "07:33｜汇集已有机器人数据：Open X-Embodiment",
+        "status": "retained"
+      },
+      {
+        "timestamp": "08:33",
+        "line": 32,
+        "section": "07:33｜汇集已有机器人数据：Open X-Embodiment",
+        "status": "retained"
+      },
+      {
+        "timestamp": "09:10",
+        "line": 32,
+        "section": "07:33｜汇集已有机器人数据：Open X-Embodiment",
+        "status": "retained"
+      },
+      {
+        "timestamp": "09:37",
+        "line": 39,
+        "section": "07:33｜汇集已有机器人数据：Open X-Embodiment",
+        "status": "retained"
+      },
+      {
+        "timestamp": "10:01",
+        "line": 39,
+        "section": "07:33｜汇集已有机器人数据：Open X-Embodiment",
+        "status": "retained"
+      },
+      {
+        "timestamp": "10:31",
+        "line": 39,
+        "section": "07:33｜汇集已有机器人数据：Open X-Embodiment",
+        "status": "retained"
+      },
+      {
+        "timestamp": "11:09",
+        "line": 39,
+        "section": "07:33｜汇集已有机器人数据：Open X-Embodiment",
+        "status": "retained"
+      },
+      {
+        "timestamp": "11:49",
+        "line": 48,
+        "section": "11:49｜异构输入输出与多模态序列建模",
+        "status": "retained"
+      },
+      {
+        "timestamp": "12:16",
+        "line": 48,
+        "section": "11:49｜异构输入输出与多模态序列建模",
+        "status": "retained"
+      },
+      {
+        "timestamp": "12:54",
+        "line": 48,
+        "section": "11:49｜异构输入输出与多模态序列建模",
+        "status": "retained"
+      },
+      {
+        "timestamp": "13:18",
+        "line": 48,
+        "section": "11:49｜异构输入输出与多模态序列建模",
+        "status": "retained"
+      },
+      {
+        "timestamp": "13:58",
+        "line": 48,
+        "section": "11:49｜异构输入输出与多模态序列建模",
+        "status": "retained"
+      },
+      {
+        "timestamp": "14:24",
+        "line": 57,
+        "section": "14:24｜Octo 的架构与目标条件训练",
+        "status": "retained"
+      },
+      {
+        "timestamp": "14:49",
+        "line": 57,
+        "section": "14:24｜Octo 的架构与目标条件训练",
+        "status": "retained"
+      },
+      {
+        "timestamp": "15:17",
+        "line": 57,
+        "section": "14:24｜Octo 的架构与目标条件训练",
+        "status": "retained"
+      },
+      {
+        "timestamp": "16:03",
+        "line": 62,
+        "section": "14:24｜Octo 的架构与目标条件训练",
+        "status": "retained"
+      },
+      {
+        "timestamp": "16:31",
+        "line": 62,
+        "section": "14:24｜Octo 的架构与目标条件训练",
+        "status": "retained"
+      },
+      {
+        "timestamp": "16:59",
+        "line": 62,
+        "section": "14:24｜Octo 的架构与目标条件训练",
+        "status": "retained"
+      },
+      {
+        "timestamp": "17:30",
+        "line": 62,
+        "section": "14:24｜Octo 的架构与目标条件训练",
+        "status": "retained"
+      },
+      {
+        "timestamp": "17:57",
+        "line": 71,
+        "section": "17:57｜Octo 的设计经验与实验",
+        "status": "retained"
+      },
+      {
+        "timestamp": "18:28",
+        "line": 71,
+        "section": "17:57｜Octo 的设计经验与实验",
+        "status": "retained"
+      },
+      {
+        "timestamp": "18:58",
+        "line": 71,
+        "section": "17:57｜Octo 的设计经验与实验",
+        "status": "retained"
+      },
+      {
+        "timestamp": "19:33",
+        "line": 71,
+        "section": "17:57｜Octo 的设计经验与实验",
+        "status": "retained"
+      },
+      {
+        "timestamp": "20:02",
+        "line": 80,
+        "section": "17:57｜Octo 的设计经验与实验",
+        "status": "retained"
+      },
+      {
+        "timestamp": "20:29",
+        "line": 80,
+        "section": "17:57｜Octo 的设计经验与实验",
+        "status": "retained"
+      },
+      {
+        "timestamp": "20:59",
+        "line": 80,
+        "section": "17:57｜Octo 的设计经验与实验",
+        "status": "retained"
+      },
+      {
+        "timestamp": "21:37",
+        "line": 80,
+        "section": "17:57｜Octo 的设计经验与实验",
+        "status": "retained"
+      },
+      {
+        "timestamp": "21:59",
+        "line": 80,
+        "section": "17:57｜Octo 的设计经验与实验",
+        "status": "retained"
+      },
+      {
+        "timestamp": "22:35",
+        "line": 89,
+        "section": "22:35｜适配新观测、动作空间与机器人",
+        "status": "retained"
+      },
+      {
+        "timestamp": "23:03",
+        "line": 89,
+        "section": "22:35｜适配新观测、动作空间与机器人",
+        "status": "retained"
+      },
+      {
+        "timestamp": "23:40",
+        "line": 89,
+        "section": "22:35｜适配新观测、动作空间与机器人",
+        "status": "retained"
+      },
+      {
+        "timestamp": "24:17",
+        "line": 89,
+        "section": "22:35｜适配新观测、动作空间与机器人",
+        "status": "retained"
+      },
+      {
+        "timestamp": "24:49",
+        "line": 89,
+        "section": "22:35｜适配新观测、动作空间与机器人",
+        "status": "retained"
+      },
+      {
+        "timestamp": "25:36",
+        "line": 100,
+        "section": "25:36｜CrossFormer：跨越操作、导航、行走与飞行",
+        "status": "retained"
+      },
+      {
+        "timestamp": "26:05",
+        "line": 100,
+        "section": "25:36｜CrossFormer：跨越操作、导航、行走与飞行",
+        "status": "retained"
+      },
+      {
+        "timestamp": "26:36",
+        "line": 100,
+        "section": "25:36｜CrossFormer：跨越操作、导航、行走与飞行",
+        "status": "retained"
+      },
+      {
+        "timestamp": "27:15",
+        "line": 100,
+        "section": "25:36｜CrossFormer：跨越操作、导航、行走与飞行",
+        "status": "retained"
+      },
+      {
+        "timestamp": "27:52",
+        "line": 107,
+        "section": "25:36｜CrossFormer：跨越操作、导航、行走与飞行",
+        "status": "retained"
+      },
+      {
+        "timestamp": "28:34",
+        "line": 107,
+        "section": "25:36｜CrossFormer：跨越操作、导航、行走与飞行",
+        "status": "retained"
+      },
+      {
+        "timestamp": "29:02",
+        "line": 107,
+        "section": "25:36｜CrossFormer：跨越操作、导航、行走与飞行",
+        "status": "retained"
+      },
+      {
+        "timestamp": "29:35",
+        "line": 112,
+        "section": "25:36｜CrossFormer：跨越操作、导航、行走与飞行",
+        "status": "retained"
+      },
+      {
+        "timestamp": "30:05",
+        "line": 112,
+        "section": "25:36｜CrossFormer：跨越操作、导航、行走与飞行",
+        "status": "retained"
+      },
+      {
+        "timestamp": "30:30",
+        "line": 112,
+        "section": "25:36｜CrossFormer：跨越操作、导航、行走与飞行",
+        "status": "retained"
+      },
+      {
+        "timestamp": "30:59",
+        "line": 119,
+        "section": "30:59｜多任务预训练是否改善后训练",
+        "status": "retained"
+      },
+      {
+        "timestamp": "31:29",
+        "line": 119,
+        "section": "30:59｜多任务预训练是否改善后训练",
+        "status": "retained"
+      },
+      {
+        "timestamp": "32:02",
+        "line": 119,
+        "section": "30:59｜多任务预训练是否改善后训练",
+        "status": "retained"
+      },
+      {
+        "timestamp": "32:36",
+        "line": 119,
+        "section": "30:59｜多任务预训练是否改善后训练",
+        "status": "retained"
+      },
+      {
+        "timestamp": "33:01",
+        "line": 119,
+        "section": "30:59｜多任务预训练是否改善后训练",
+        "status": "retained"
+      },
+      {
+        "timestamp": "33:28",
+        "line": 119,
+        "section": "30:59｜多任务预训练是否改善后训练",
+        "status": "retained"
+      },
+      {
+        "timestamp": "34:02",
+        "line": 130,
+        "section": "34:02｜从互联网预训练 VLM 到 VLA",
+        "status": "retained"
+      },
+      {
+        "timestamp": "34:41",
+        "line": 130,
+        "section": "34:02｜从互联网预训练 VLM 到 VLA",
+        "status": "retained"
+      },
+      {
+        "timestamp": "35:21",
+        "line": 130,
+        "section": "34:02｜从互联网预训练 VLM 到 VLA",
+        "status": "retained"
+      },
+      {
+        "timestamp": "35:53",
+        "line": 130,
+        "section": "34:02｜从互联网预训练 VLM 到 VLA",
+        "status": "retained"
+      },
+      {
+        "timestamp": "36:22",
+        "line": 130,
+        "section": "34:02｜从互联网预训练 VLM 到 VLA",
+        "status": "retained"
+      },
+      {
+        "timestamp": "37:02",
+        "line": 141,
+        "section": "37:02｜如何判断自回归 VLA 的训练进展",
+        "status": "retained"
+      },
+      {
+        "timestamp": "37:38",
+        "line": 141,
+        "section": "37:02｜如何判断自回归 VLA 的训练进展",
+        "status": "retained"
+      },
+      {
+        "timestamp": "38:15",
+        "line": 141,
+        "section": "37:02｜如何判断自回归 VLA 的训练进展",
+        "status": "retained"
+      },
+      {
+        "timestamp": "38:44",
+        "line": 141,
+        "section": "37:02｜如何判断自回归 VLA 的训练进展",
+        "status": "retained"
+      },
+      {
+        "timestamp": "39:08",
+        "line": 150,
+        "section": "39:08｜异构批次：填充与序列打包",
+        "status": "retained"
+      },
+      {
+        "timestamp": "39:37",
+        "line": 150,
+        "section": "39:08｜异构批次：填充与序列打包",
+        "status": "retained"
+      },
+      {
+        "timestamp": "40:05",
+        "line": 150,
+        "section": "39:08｜异构批次：填充与序列打包",
+        "status": "retained"
+      },
+      {
+        "timestamp": "40:32",
+        "line": 155,
+        "section": "39:08｜异构批次：填充与序列打包",
+        "status": "retained"
+      },
+      {
+        "timestamp": "41:01",
+        "line": 155,
+        "section": "39:08｜异构批次：填充与序列打包",
+        "status": "retained"
+      },
+      {
+        "timestamp": "41:36",
+        "line": 155,
+        "section": "39:08｜异构批次：填充与序列打包",
+        "status": "retained"
+      },
+      {
+        "timestamp": "42:01",
+        "line": 155,
+        "section": "39:08｜异构批次：填充与序列打包",
+        "status": "retained"
+      },
+      {
+        "timestamp": "42:30",
+        "line": 164,
+        "section": "42:30｜数据加载、随机性与真实训练效果",
+        "status": "retained"
+      },
+      {
+        "timestamp": "42:54",
+        "line": 164,
+        "section": "42:30｜数据加载、随机性与真实训练效果",
+        "status": "retained"
+      },
+      {
+        "timestamp": "43:18",
+        "line": 164,
+        "section": "42:30｜数据加载、随机性与真实训练效果",
+        "status": "retained"
+      },
+      {
+        "timestamp": "43:43",
+        "line": 164,
+        "section": "42:30｜数据加载、随机性与真实训练效果",
+        "status": "retained"
+      },
+      {
+        "timestamp": "44:18",
+        "line": 164,
+        "section": "42:30｜数据加载、随机性与真实训练效果",
+        "status": "retained"
+      },
+      {
+        "timestamp": "44:51",
+        "line": 171,
+        "section": "42:30｜数据加载、随机性与真实训练效果",
+        "status": "retained"
+      },
+      {
+        "timestamp": "45:22",
+        "line": 171,
+        "section": "42:30｜数据加载、随机性与真实训练效果",
+        "status": "retained"
+      },
+      {
+        "timestamp": "45:54",
+        "line": 178,
+        "section": "45:54｜不同动作空间：多头与统一动作专家",
+        "status": "retained"
+      },
+      {
+        "timestamp": "46:20",
+        "line": 178,
+        "section": "45:54｜不同动作空间：多头与统一动作专家",
+        "status": "retained"
+      },
+      {
+        "timestamp": "46:51",
+        "line": 178,
+        "section": "45:54｜不同动作空间：多头与统一动作专家",
+        "status": "retained"
+      },
+      {
+        "timestamp": "47:19",
+        "line": 178,
+        "section": "45:54｜不同动作空间：多头与统一动作专家",
+        "status": "retained"
+      },
+      {
+        "timestamp": "48:00",
+        "line": 185,
+        "section": "45:54｜不同动作空间：多头与统一动作专家",
+        "status": "retained"
+      },
+      {
+        "timestamp": "48:47",
+        "line": 185,
+        "section": "45:54｜不同动作空间：多头与统一动作专家",
+        "status": "retained"
+      },
+      {
+        "timestamp": "49:31",
+        "line": 185,
+        "section": "45:54｜不同动作空间：多头与统一动作专家",
+        "status": "retained"
+      },
+      {
+        "timestamp": "50:03",
+        "line": 185,
+        "section": "45:54｜不同动作空间：多头与统一动作专家",
+        "status": "retained"
+      },
+      {
+        "timestamp": "50:28",
+        "line": 190,
+        "section": "45:54｜不同动作空间：多头与统一动作专家",
+        "status": "retained"
+      },
+      {
+        "timestamp": "50:52",
+        "line": 190,
+        "section": "45:54｜不同动作空间：多头与统一动作专家",
+        "status": "retained"
+      },
+      {
+        "timestamp": "51:19",
+        "line": 190,
+        "section": "45:54｜不同动作空间：多头与统一动作专家",
+        "status": "retained"
+      },
+      {
+        "timestamp": "52:00",
+        "line": 197,
+        "section": "52:00｜FAST 表征训练、流匹配与知识隔离",
+        "status": "retained"
+      },
+      {
+        "timestamp": "52:24",
+        "line": 197,
+        "section": "52:00｜FAST 表征训练、流匹配与知识隔离",
+        "status": "retained"
+      },
+      {
+        "timestamp": "52:55",
+        "line": 197,
+        "section": "52:00｜FAST 表征训练、流匹配与知识隔离",
+        "status": "retained"
+      },
+      {
+        "timestamp": "53:24",
+        "line": 197,
+        "section": "52:00｜FAST 表征训练、流匹配与知识隔离",
+        "status": "retained"
+      },
+      {
+        "timestamp": "53:59",
+        "line": 197,
+        "section": "52:00｜FAST 表征训练、流匹配与知识隔离",
+        "status": "retained"
+      },
+      {
+        "timestamp": "54:37",
+        "line": 208,
+        "section": "54:37｜真实机器人评估为何难以扩展",
+        "status": "retained"
+      },
+      {
+        "timestamp": "55:06",
+        "line": 208,
+        "section": "54:37｜真实机器人评估为何难以扩展",
+        "status": "retained"
+      },
+      {
+        "timestamp": "55:29",
+        "line": 208,
+        "section": "54:37｜真实机器人评估为何难以扩展",
+        "status": "retained"
+      },
+      {
+        "timestamp": "55:51",
+        "line": 208,
+        "section": "54:37｜真实机器人评估为何难以扩展",
+        "status": "retained"
+      },
+      {
+        "timestamp": "56:22",
+        "line": 208,
+        "section": "54:37｜真实机器人评估为何难以扩展",
+        "status": "retained"
+      },
+      {
+        "timestamp": "56:45",
+        "line": 208,
+        "section": "54:37｜真实机器人评估为何难以扩展",
+        "status": "retained"
+      },
+      {
+        "timestamp": "57:07",
+        "line": 217,
+        "section": "57:07｜SIMPLER：用仿真比较真实策略",
+        "status": "retained"
+      },
+      {
+        "timestamp": "57:36",
+        "line": 217,
+        "section": "57:07｜SIMPLER：用仿真比较真实策略",
+        "status": "retained"
+      },
+      {
+        "timestamp": "58:09",
+        "line": 217,
+        "section": "57:07｜SIMPLER：用仿真比较真实策略",
+        "status": "retained"
+      },
+      {
+        "timestamp": "58:38",
+        "line": 222,
+        "section": "57:07｜SIMPLER：用仿真比较真实策略",
+        "status": "retained"
+      },
+      {
+        "timestamp": "59:10",
+        "line": 222,
+        "section": "57:07｜SIMPLER：用仿真比较真实策略",
+        "status": "retained"
+      },
+      {
+        "timestamp": "59:37",
+        "line": 225,
+        "section": "57:07｜SIMPLER：用仿真比较真实策略",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:00:07",
+        "line": 225,
+        "section": "57:07｜SIMPLER：用仿真比较真实策略",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:00:33",
+        "line": 231,
+        "section": "57:07｜SIMPLER：用仿真比较真实策略",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:01:03",
+        "line": 231,
+        "section": "57:07｜SIMPLER：用仿真比较真实策略",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:01:35",
+        "line": 236,
+        "section": "57:07｜SIMPLER：用仿真比较真实策略",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:02:11",
+        "line": 236,
+        "section": "57:07｜SIMPLER：用仿真比较真实策略",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:02:35",
+        "line": 243,
+        "section": "1:02:35｜本讲回顾",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:03:07",
+        "line": 243,
+        "section": "1:02:35｜本讲回顾",
+        "status": "retained"
+      }
+    ]
+  },
+  "10": {
+    "exists": true,
+    "source_unchanged": true,
+    "source_segments": 84,
+    "retained_segments": 84,
+    "omitted_segments": 0,
+    "missing": [],
+    "extra": [],
+    "duplicated": [],
+    "chars": 8569,
+    "replacement_characters": 0,
+    "math_blocks_even": true,
+    "coverage": [
+      {
+        "timestamp": "00:00",
+        "line": 7,
+        "section": "00:00｜更多遥操作数据是否就是全部答案",
+        "status": "retained"
+      },
+      {
+        "timestamp": "00:43",
+        "line": 7,
+        "section": "00:00｜更多遥操作数据是否就是全部答案",
+        "status": "retained"
+      },
+      {
+        "timestamp": "01:10",
+        "line": 7,
+        "section": "00:00｜更多遥操作数据是否就是全部答案",
+        "status": "retained"
+      },
+      {
+        "timestamp": "01:41",
+        "line": 7,
+        "section": "00:00｜更多遥操作数据是否就是全部答案",
+        "status": "retained"
+      },
+      {
+        "timestamp": "02:24",
+        "line": 14,
+        "section": "00:00｜更多遥操作数据是否就是全部答案",
+        "status": "retained"
+      },
+      {
+        "timestamp": "03:00",
+        "line": 14,
+        "section": "00:00｜更多遥操作数据是否就是全部答案",
+        "status": "retained"
+      },
+      {
+        "timestamp": "03:43",
+        "line": 14,
+        "section": "00:00｜更多遥操作数据是否就是全部答案",
+        "status": "retained"
+      },
+      {
+        "timestamp": "04:34",
+        "line": 14,
+        "section": "00:00｜更多遥操作数据是否就是全部答案",
+        "status": "retained"
+      },
+      {
+        "timestamp": "05:23",
+        "line": 23,
+        "section": "05:23｜具身思维链：先生成扎根场景的中间表示",
+        "status": "retained"
+      },
+      {
+        "timestamp": "05:50",
+        "line": 23,
+        "section": "05:23｜具身思维链：先生成扎根场景的中间表示",
+        "status": "retained"
+      },
+      {
+        "timestamp": "06:35",
+        "line": 23,
+        "section": "05:23｜具身思维链：先生成扎根场景的中间表示",
+        "status": "retained"
+      },
+      {
+        "timestamp": "07:15",
+        "line": 23,
+        "section": "05:23｜具身思维链：先生成扎根场景的中间表示",
+        "status": "retained"
+      },
+      {
+        "timestamp": "08:05",
+        "line": 34,
+        "section": "08:05｜泛化、可解释性与人类纠正",
+        "status": "retained"
+      },
+      {
+        "timestamp": "08:43",
+        "line": 34,
+        "section": "08:05｜泛化、可解释性与人类纠正",
+        "status": "retained"
+      },
+      {
+        "timestamp": "09:25",
+        "line": 39,
+        "section": "08:05｜泛化、可解释性与人类纠正",
+        "status": "retained"
+      },
+      {
+        "timestamp": "10:08",
+        "line": 39,
+        "section": "08:05｜泛化、可解释性与人类纠正",
+        "status": "retained"
+      },
+      {
+        "timestamp": "10:38",
+        "line": 44,
+        "section": "08:05｜泛化、可解释性与人类纠正",
+        "status": "retained"
+      },
+      {
+        "timestamp": "11:05",
+        "line": 44,
+        "section": "08:05｜泛化、可解释性与人类纠正",
+        "status": "retained"
+      },
+      {
+        "timestamp": "11:53",
+        "line": 44,
+        "section": "08:05｜泛化、可解释性与人类纠正",
+        "status": "retained"
+      },
+      {
+        "timestamp": "12:34",
+        "line": 51,
+        "section": "08:05｜泛化、可解释性与人类纠正",
+        "status": "retained"
+      },
+      {
+        "timestamp": "13:01",
+        "line": 51,
+        "section": "08:05｜泛化、可解释性与人类纠正",
+        "status": "retained"
+      },
+      {
+        "timestamp": "13:44",
+        "line": 56,
+        "section": "13:44｜推理的延迟与三个机制假设",
+        "status": "retained"
+      },
+      {
+        "timestamp": "14:13",
+        "line": 56,
+        "section": "13:44｜推理的延迟与三个机制假设",
+        "status": "retained"
+      },
+      {
+        "timestamp": "14:57",
+        "line": 56,
+        "section": "13:44｜推理的延迟与三个机制假设",
+        "status": "retained"
+      },
+      {
+        "timestamp": "15:29",
+        "line": 56,
+        "section": "13:44｜推理的延迟与三个机制假设",
+        "status": "retained"
+      },
+      {
+        "timestamp": "16:06",
+        "line": 56,
+        "section": "13:44｜推理的延迟与三个机制假设",
+        "status": "retained"
+      },
+      {
+        "timestamp": "16:31",
+        "line": 63,
+        "section": "13:44｜推理的延迟与三个机制假设",
+        "status": "retained"
+      },
+      {
+        "timestamp": "16:58",
+        "line": 63,
+        "section": "13:44｜推理的延迟与三个机制假设",
+        "status": "retained"
+      },
+      {
+        "timestamp": "17:38",
+        "line": 63,
+        "section": "13:44｜推理的延迟与三个机制假设",
+        "status": "retained"
+      },
+      {
+        "timestamp": "18:07",
+        "line": 68,
+        "section": "13:44｜推理的延迟与三个机制假设",
+        "status": "retained"
+      },
+      {
+        "timestamp": "18:46",
+        "line": 68,
+        "section": "13:44｜推理的延迟与三个机制假设",
+        "status": "retained"
+      },
+      {
+        "timestamp": "19:32",
+        "line": 68,
+        "section": "13:44｜推理的延迟与三个机制假设",
+        "status": "retained"
+      },
+      {
+        "timestamp": "20:03",
+        "line": 73,
+        "section": "13:44｜推理的延迟与三个机制假设",
+        "status": "retained"
+      },
+      {
+        "timestamp": "20:34",
+        "line": 73,
+        "section": "13:44｜推理的延迟与三个机制假设",
+        "status": "retained"
+      },
+      {
+        "timestamp": "21:19",
+        "line": 80,
+        "section": "21:19｜ECoT-Lite：推理预训练与推理丢弃",
+        "status": "retained"
+      },
+      {
+        "timestamp": "21:53",
+        "line": 80,
+        "section": "21:19｜ECoT-Lite：推理预训练与推理丢弃",
+        "status": "retained"
+      },
+      {
+        "timestamp": "22:41",
+        "line": 85,
+        "section": "21:19｜ECoT-Lite：推理预训练与推理丢弃",
+        "status": "retained"
+      },
+      {
+        "timestamp": "23:13",
+        "line": 85,
+        "section": "21:19｜ECoT-Lite：推理预训练与推理丢弃",
+        "status": "retained"
+      },
+      {
+        "timestamp": "23:53",
+        "line": 90,
+        "section": "21:19｜ECoT-Lite：推理预训练与推理丢弃",
+        "status": "retained"
+      },
+      {
+        "timestamp": "24:41",
+        "line": 90,
+        "section": "21:19｜ECoT-Lite：推理预训练与推理丢弃",
+        "status": "retained"
+      },
+      {
+        "timestamp": "25:22",
+        "line": 95,
+        "section": "21:19｜ECoT-Lite：推理预训练与推理丢弃",
+        "status": "retained"
+      },
+      {
+        "timestamp": "26:05",
+        "line": 95,
+        "section": "21:19｜ECoT-Lite：推理预训练与推理丢弃",
+        "status": "retained"
+      },
+      {
+        "timestamp": "26:34",
+        "line": 100,
+        "section": "26:34｜测试时计算扩展与规划的关系",
+        "status": "retained"
+      },
+      {
+        "timestamp": "27:20",
+        "line": 100,
+        "section": "26:34｜测试时计算扩展与规划的关系",
+        "status": "retained"
+      },
+      {
+        "timestamp": "28:07",
+        "line": 107,
+        "section": "28:07｜围棋搜索的收益与语言任务的条件",
+        "status": "retained"
+      },
+      {
+        "timestamp": "29:07",
+        "line": 107,
+        "section": "28:07｜围棋搜索的收益与语言任务的条件",
+        "status": "retained"
+      },
+      {
+        "timestamp": "29:51",
+        "line": 107,
+        "section": "28:07｜围棋搜索的收益与语言任务的条件",
+        "status": "retained"
+      },
+      {
+        "timestamp": "30:31",
+        "line": 114,
+        "section": "28:07｜围棋搜索的收益与语言任务的条件",
+        "status": "retained"
+      },
+      {
+        "timestamp": "30:58",
+        "line": 114,
+        "section": "28:07｜围棋搜索的收益与语言任务的条件",
+        "status": "retained"
+      },
+      {
+        "timestamp": "31:42",
+        "line": 114,
+        "section": "28:07｜围棋搜索的收益与语言任务的条件",
+        "status": "retained"
+      },
+      {
+        "timestamp": "32:28",
+        "line": 119,
+        "section": "28:07｜围棋搜索的收益与语言任务的条件",
+        "status": "retained"
+      },
+      {
+        "timestamp": "32:56",
+        "line": 119,
+        "section": "28:07｜围棋搜索的收益与语言任务的条件",
+        "status": "retained"
+      },
+      {
+        "timestamp": "33:43",
+        "line": 126,
+        "section": "33:43｜中间词元为何增加计算能力",
+        "status": "retained"
+      },
+      {
+        "timestamp": "34:10",
+        "line": 126,
+        "section": "33:43｜中间词元为何增加计算能力",
+        "status": "retained"
+      },
+      {
+        "timestamp": "34:37",
+        "line": 126,
+        "section": "33:43｜中间词元为何增加计算能力",
+        "status": "retained"
+      },
+      {
+        "timestamp": "35:30",
+        "line": 135,
+        "section": "35:30｜从思维链提示到训练模型推理",
+        "status": "retained"
+      },
+      {
+        "timestamp": "35:59",
+        "line": 135,
+        "section": "35:30｜从思维链提示到训练模型推理",
+        "status": "retained"
+      },
+      {
+        "timestamp": "36:43",
+        "line": 135,
+        "section": "35:30｜从思维链提示到训练模型推理",
+        "status": "retained"
+      },
+      {
+        "timestamp": "37:09",
+        "line": 142,
+        "section": "35:30｜从思维链提示到训练模型推理",
+        "status": "retained"
+      },
+      {
+        "timestamp": "37:55",
+        "line": 142,
+        "section": "35:30｜从思维链提示到训练模型推理",
+        "status": "retained"
+      },
+      {
+        "timestamp": "38:33",
+        "line": 142,
+        "section": "35:30｜从思维链提示到训练模型推理",
+        "status": "retained"
+      },
+      {
+        "timestamp": "39:09",
+        "line": 142,
+        "section": "35:30｜从思维链提示到训练模型推理",
+        "status": "retained"
+      },
+      {
+        "timestamp": "39:57",
+        "line": 142,
+        "section": "35:30｜从思维链提示到训练模型推理",
+        "status": "retained"
+      },
+      {
+        "timestamp": "40:48",
+        "line": 151,
+        "section": "40:48｜GRPO：用组内比较替代学习评论家",
+        "status": "retained"
+      },
+      {
+        "timestamp": "41:37",
+        "line": 151,
+        "section": "40:48｜GRPO：用组内比较替代学习评论家",
+        "status": "retained"
+      },
+      {
+        "timestamp": "42:31",
+        "line": 151,
+        "section": "40:48｜GRPO：用组内比较替代学习评论家",
+        "status": "retained"
+      },
+      {
+        "timestamp": "43:07",
+        "line": 168,
+        "section": "43:07｜强基础模型与自发反思行为",
+        "status": "retained"
+      },
+      {
+        "timestamp": "43:35",
+        "line": 168,
+        "section": "43:07｜强基础模型与自发反思行为",
+        "status": "retained"
+      },
+      {
+        "timestamp": "44:21",
+        "line": 168,
+        "section": "43:07｜强基础模型与自发反思行为",
+        "status": "retained"
+      },
+      {
+        "timestamp": "45:18",
+        "line": 168,
+        "section": "43:07｜强基础模型与自发反思行为",
+        "status": "retained"
+      },
+      {
+        "timestamp": "45:56",
+        "line": 168,
+        "section": "43:07｜强基础模型与自发反思行为",
+        "status": "retained"
+      },
+      {
+        "timestamp": "46:40",
+        "line": 177,
+        "section": "46:40｜视觉 RL 与只奖励答案的缺陷",
+        "status": "retained"
+      },
+      {
+        "timestamp": "47:29",
+        "line": 177,
+        "section": "46:40｜视觉 RL 与只奖励答案的缺陷",
+        "status": "retained"
+      },
+      {
+        "timestamp": "48:08",
+        "line": 177,
+        "section": "46:40｜视觉 RL 与只奖励答案的缺陷",
+        "status": "retained"
+      },
+      {
+        "timestamp": "48:49",
+        "line": 182,
+        "section": "46:40｜视觉 RL 与只奖励答案的缺陷",
+        "status": "retained"
+      },
+      {
+        "timestamp": "49:37",
+        "line": 182,
+        "section": "46:40｜视觉 RL 与只奖励答案的缺陷",
+        "status": "retained"
+      },
+      {
+        "timestamp": "50:11",
+        "line": 189,
+        "section": "50:11｜Argos：验证中间的空间、时间和推理依据",
+        "status": "retained"
+      },
+      {
+        "timestamp": "51:04",
+        "line": 189,
+        "section": "50:11｜Argos：验证中间的空间、时间和推理依据",
+        "status": "retained"
+      },
+      {
+        "timestamp": "51:50",
+        "line": 189,
+        "section": "50:11｜Argos：验证中间的空间、时间和推理依据",
+        "status": "retained"
+      },
+      {
+        "timestamp": "52:27",
+        "line": 198,
+        "section": "52:27｜高层推理与快速连续控制",
+        "status": "retained"
+      },
+      {
+        "timestamp": "52:58",
+        "line": 198,
+        "section": "52:27｜高层推理与快速连续控制",
+        "status": "retained"
+      },
+      {
+        "timestamp": "53:49",
+        "line": 205,
+        "section": "53:49｜本讲的四个结论与开放问题",
+        "status": "retained"
+      },
+      {
+        "timestamp": "54:31",
+        "line": 205,
+        "section": "53:49｜本讲的四个结论与开放问题",
+        "status": "retained"
+      },
+      {
+        "timestamp": "55:03",
+        "line": 205,
+        "section": "53:49｜本讲的四个结论与开放问题",
+        "status": "retained"
+      }
+    ]
+  },
+  "11": {
+    "exists": true,
+    "source_unchanged": true,
+    "source_segments": 109,
+    "retained_segments": 109,
+    "omitted_segments": 0,
+    "missing": [],
+    "extra": [],
+    "duplicated": [],
+    "chars": 10326,
+    "replacement_characters": 0,
+    "math_blocks_even": true,
+    "coverage": [
+      {
+        "timestamp": "00:00",
+        "line": 7,
+        "section": "00:00｜最后一讲与项目部署安排",
+        "status": "retained"
+      },
+      {
+        "timestamp": "00:42",
+        "line": 7,
+        "section": "00:00｜最后一讲与项目部署安排",
+        "status": "retained"
+      },
+      {
+        "timestamp": "01:08",
+        "line": 7,
+        "section": "00:00｜最后一讲与项目部署安排",
+        "status": "retained"
+      },
+      {
+        "timestamp": "01:36",
+        "line": 14,
+        "section": "01:36｜精彩演示与真实泛化之间的距离",
+        "status": "retained"
+      },
+      {
+        "timestamp": "02:07",
+        "line": 14,
+        "section": "01:36｜精彩演示与真实泛化之间的距离",
+        "status": "retained"
+      },
+      {
+        "timestamp": "02:48",
+        "line": 14,
+        "section": "01:36｜精彩演示与真实泛化之间的距离",
+        "status": "retained"
+      },
+      {
+        "timestamp": "03:27",
+        "line": 14,
+        "section": "01:36｜精彩演示与真实泛化之间的距离",
+        "status": "retained"
+      },
+      {
+        "timestamp": "04:13",
+        "line": 21,
+        "section": "01:36｜精彩演示与真实泛化之间的距离",
+        "status": "retained"
+      },
+      {
+        "timestamp": "04:38",
+        "line": 21,
+        "section": "01:36｜精彩演示与真实泛化之间的距离",
+        "status": "retained"
+      },
+      {
+        "timestamp": "05:03",
+        "line": 28,
+        "section": "05:03｜泛化的范围与具身智能目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "05:36",
+        "line": 28,
+        "section": "05:03｜泛化的范围与具身智能目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "06:12",
+        "line": 28,
+        "section": "05:03｜泛化的范围与具身智能目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "06:51",
+        "line": 35,
+        "section": "05:03｜泛化的范围与具身智能目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "07:31",
+        "line": 35,
+        "section": "05:03｜泛化的范围与具身智能目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "08:19",
+        "line": 35,
+        "section": "05:03｜泛化的范围与具身智能目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "09:03",
+        "line": 35,
+        "section": "05:03｜泛化的范围与具身智能目标",
+        "status": "retained"
+      },
+      {
+        "timestamp": "09:26",
+        "line": 44,
+        "section": "09:26｜开放问题一：最好的机器人骨干与数据配方",
+        "status": "retained"
+      },
+      {
+        "timestamp": "09:50",
+        "line": 44,
+        "section": "09:26｜开放问题一：最好的机器人骨干与数据配方",
+        "status": "retained"
+      },
+      {
+        "timestamp": "10:20",
+        "line": 44,
+        "section": "09:26｜开放问题一：最好的机器人骨干与数据配方",
+        "status": "retained"
+      },
+      {
+        "timestamp": "10:40",
+        "line": 44,
+        "section": "09:26｜开放问题一：最好的机器人骨干与数据配方",
+        "status": "retained"
+      },
+      {
+        "timestamp": "11:16",
+        "line": 55,
+        "section": "09:26｜开放问题一：最好的机器人骨干与数据配方",
+        "status": "retained"
+      },
+      {
+        "timestamp": "11:49",
+        "line": 55,
+        "section": "09:26｜开放问题一：最好的机器人骨干与数据配方",
+        "status": "retained"
+      },
+      {
+        "timestamp": "12:35",
+        "line": 60,
+        "section": "09:26｜开放问题一：最好的机器人骨干与数据配方",
+        "status": "retained"
+      },
+      {
+        "timestamp": "13:11",
+        "line": 60,
+        "section": "09:26｜开放问题一：最好的机器人骨干与数据配方",
+        "status": "retained"
+      },
+      {
+        "timestamp": "13:45",
+        "line": 67,
+        "section": "13:45｜开放问题二：如何规模化采集真实数据",
+        "status": "retained"
+      },
+      {
+        "timestamp": "14:21",
+        "line": 67,
+        "section": "13:45｜开放问题二：如何规模化采集真实数据",
+        "status": "retained"
+      },
+      {
+        "timestamp": "14:47",
+        "line": 67,
+        "section": "13:45｜开放问题二：如何规模化采集真实数据",
+        "status": "retained"
+      },
+      {
+        "timestamp": "15:12",
+        "line": 67,
+        "section": "13:45｜开放问题二：如何规模化采集真实数据",
+        "status": "retained"
+      },
+      {
+        "timestamp": "15:53",
+        "line": 67,
+        "section": "13:45｜开放问题二：如何规模化采集真实数据",
+        "status": "retained"
+      },
+      {
+        "timestamp": "16:37",
+        "line": 78,
+        "section": "16:37｜开放问题三：兼顾灵巧性与通用性",
+        "status": "retained"
+      },
+      {
+        "timestamp": "17:13",
+        "line": 78,
+        "section": "16:37｜开放问题三：兼顾灵巧性与通用性",
+        "status": "retained"
+      },
+      {
+        "timestamp": "18:03",
+        "line": 78,
+        "section": "16:37｜开放问题三：兼顾灵巧性与通用性",
+        "status": "retained"
+      },
+      {
+        "timestamp": "18:41",
+        "line": 78,
+        "section": "16:37｜开放问题三：兼顾灵巧性与通用性",
+        "status": "retained"
+      },
+      {
+        "timestamp": "19:15",
+        "line": 85,
+        "section": "16:37｜开放问题三：兼顾灵巧性与通用性",
+        "status": "retained"
+      },
+      {
+        "timestamp": "19:58",
+        "line": 85,
+        "section": "16:37｜开放问题三：兼顾灵巧性与通用性",
+        "status": "retained"
+      },
+      {
+        "timestamp": "20:29",
+        "line": 85,
+        "section": "16:37｜开放问题三：兼顾灵巧性与通用性",
+        "status": "retained"
+      },
+      {
+        "timestamp": "21:09",
+        "line": 94,
+        "section": "21:09｜机器人感知的长尾与语言桥接",
+        "status": "retained"
+      },
+      {
+        "timestamp": "21:35",
+        "line": 94,
+        "section": "21:09｜机器人感知的长尾与语言桥接",
+        "status": "retained"
+      },
+      {
+        "timestamp": "22:00",
+        "line": 94,
+        "section": "21:09｜机器人感知的长尾与语言桥接",
+        "status": "retained"
+      },
+      {
+        "timestamp": "22:30",
+        "line": 94,
+        "section": "21:09｜机器人感知的长尾与语言桥接",
+        "status": "retained"
+      },
+      {
+        "timestamp": "23:10",
+        "line": 103,
+        "section": "21:09｜机器人感知的长尾与语言桥接",
+        "status": "retained"
+      },
+      {
+        "timestamp": "23:36",
+        "line": 103,
+        "section": "21:09｜机器人感知的长尾与语言桥接",
+        "status": "retained"
+      },
+      {
+        "timestamp": "24:21",
+        "line": 110,
+        "section": "24:21｜开放问题四：何时推理，何时请求帮助",
+        "status": "retained"
+      },
+      {
+        "timestamp": "24:55",
+        "line": 110,
+        "section": "24:21｜开放问题四：何时推理，何时请求帮助",
+        "status": "retained"
+      },
+      {
+        "timestamp": "25:20",
+        "line": 110,
+        "section": "24:21｜开放问题四：何时推理，何时请求帮助",
+        "status": "retained"
+      },
+      {
+        "timestamp": "25:59",
+        "line": 110,
+        "section": "24:21｜开放问题四：何时推理，何时请求帮助",
+        "status": "retained"
+      },
+      {
+        "timestamp": "26:25",
+        "line": 117,
+        "section": "24:21｜开放问题四：何时推理，何时请求帮助",
+        "status": "retained"
+      },
+      {
+        "timestamp": "26:58",
+        "line": 117,
+        "section": "24:21｜开放问题四：何时推理，何时请求帮助",
+        "status": "retained"
+      },
+      {
+        "timestamp": "27:24",
+        "line": 117,
+        "section": "24:21｜开放问题四：何时推理，何时请求帮助",
+        "status": "retained"
+      },
+      {
+        "timestamp": "27:55",
+        "line": 117,
+        "section": "24:21｜开放问题四：何时推理，何时请求帮助",
+        "status": "retained"
+      },
+      {
+        "timestamp": "28:40",
+        "line": 126,
+        "section": "28:40｜开放问题五：强化学习能否突破示范限制",
+        "status": "retained"
+      },
+      {
+        "timestamp": "29:25",
+        "line": 126,
+        "section": "28:40｜开放问题五：强化学习能否突破示范限制",
+        "status": "retained"
+      },
+      {
+        "timestamp": "29:55",
+        "line": 126,
+        "section": "28:40｜开放问题五：强化学习能否突破示范限制",
+        "status": "retained"
+      },
+      {
+        "timestamp": "30:37",
+        "line": 126,
+        "section": "28:40｜开放问题五：强化学习能否突破示范限制",
+        "status": "retained"
+      },
+      {
+        "timestamp": "31:13",
+        "line": 137,
+        "section": "31:13｜数据飞轮：为什么不能直接混合所有数据",
+        "status": "retained"
+      },
+      {
+        "timestamp": "31:50",
+        "line": 137,
+        "section": "31:13｜数据飞轮：为什么不能直接混合所有数据",
+        "status": "retained"
+      },
+      {
+        "timestamp": "32:16",
+        "line": 137,
+        "section": "31:13｜数据飞轮：为什么不能直接混合所有数据",
+        "status": "retained"
+      },
+      {
+        "timestamp": "33:01",
+        "line": 137,
+        "section": "31:13｜数据飞轮：为什么不能直接混合所有数据",
+        "status": "retained"
+      },
+      {
+        "timestamp": "33:50",
+        "line": 144,
+        "section": "31:13｜数据飞轮：为什么不能直接混合所有数据",
+        "status": "retained"
+      },
+      {
+        "timestamp": "34:33",
+        "line": 144,
+        "section": "31:13｜数据飞轮：为什么不能直接混合所有数据",
+        "status": "retained"
+      },
+      {
+        "timestamp": "35:12",
+        "line": 153,
+        "section": "35:12｜开放问题六：部署中的快速适应",
+        "status": "retained"
+      },
+      {
+        "timestamp": "35:40",
+        "line": 153,
+        "section": "35:12｜开放问题六：部署中的快速适应",
+        "status": "retained"
+      },
+      {
+        "timestamp": "36:15",
+        "line": 153,
+        "section": "35:12｜开放问题六：部署中的快速适应",
+        "status": "retained"
+      },
+      {
+        "timestamp": "36:38",
+        "line": 153,
+        "section": "35:12｜开放问题六：部署中的快速适应",
+        "status": "retained"
+      },
+      {
+        "timestamp": "37:23",
+        "line": 162,
+        "section": "37:23｜开放问题七：移动操作的统一模型",
+        "status": "retained"
+      },
+      {
+        "timestamp": "37:56",
+        "line": 162,
+        "section": "37:23｜开放问题七：移动操作的统一模型",
+        "status": "retained"
+      },
+      {
+        "timestamp": "38:19",
+        "line": 162,
+        "section": "37:23｜开放问题七：移动操作的统一模型",
+        "status": "retained"
+      },
+      {
+        "timestamp": "39:04",
+        "line": 162,
+        "section": "37:23｜开放问题七：移动操作的统一模型",
+        "status": "retained"
+      },
+      {
+        "timestamp": "39:32",
+        "line": 171,
+        "section": "39:32｜开放问题八：跨时间尺度的多模态记忆",
+        "status": "retained"
+      },
+      {
+        "timestamp": "40:06",
+        "line": 171,
+        "section": "39:32｜开放问题八：跨时间尺度的多模态记忆",
+        "status": "retained"
+      },
+      {
+        "timestamp": "40:35",
+        "line": 171,
+        "section": "39:32｜开放问题八：跨时间尺度的多模态记忆",
+        "status": "retained"
+      },
+      {
+        "timestamp": "41:23",
+        "line": 178,
+        "section": "39:32｜开放问题八：跨时间尺度的多模态记忆",
+        "status": "retained"
+      },
+      {
+        "timestamp": "42:10",
+        "line": 185,
+        "section": "39:32｜开放问题八：跨时间尺度的多模态记忆",
+        "status": "retained"
+      },
+      {
+        "timestamp": "42:37",
+        "line": 190,
+        "section": "42:37｜具身智能的四个支柱",
+        "status": "retained"
+      },
+      {
+        "timestamp": "43:09",
+        "line": 190,
+        "section": "42:37｜具身智能的四个支柱",
+        "status": "retained"
+      },
+      {
+        "timestamp": "43:42",
+        "line": 190,
+        "section": "42:37｜具身智能的四个支柱",
+        "status": "retained"
+      },
+      {
+        "timestamp": "44:17",
+        "line": 199,
+        "section": "44:17｜研究中几个不太舒服但真实的事实",
+        "status": "retained"
+      },
+      {
+        "timestamp": "44:59",
+        "line": 199,
+        "section": "44:17｜研究中几个不太舒服但真实的事实",
+        "status": "retained"
+      },
+      {
+        "timestamp": "45:42",
+        "line": 199,
+        "section": "44:17｜研究中几个不太舒服但真实的事实",
+        "status": "retained"
+      },
+      {
+        "timestamp": "46:20",
+        "line": 210,
+        "section": "46:20｜怎样选择值得做的研究问题",
+        "status": "retained"
+      },
+      {
+        "timestamp": "46:47",
+        "line": 210,
+        "section": "46:20｜怎样选择值得做的研究问题",
+        "status": "retained"
+      },
+      {
+        "timestamp": "47:18",
+        "line": 210,
+        "section": "46:20｜怎样选择值得做的研究问题",
+        "status": "retained"
+      },
+      {
+        "timestamp": "48:01",
+        "line": 217,
+        "section": "46:20｜怎样选择值得做的研究问题",
+        "status": "retained"
+      },
+      {
+        "timestamp": "48:33",
+        "line": 217,
+        "section": "46:20｜怎样选择值得做的研究问题",
+        "status": "retained"
+      },
+      {
+        "timestamp": "49:02",
+        "line": 220,
+        "section": "46:20｜怎样选择值得做的研究问题",
+        "status": "retained"
+      },
+      {
+        "timestamp": "49:49",
+        "line": 220,
+        "section": "46:20｜怎样选择值得做的研究问题",
+        "status": "retained"
+      },
+      {
+        "timestamp": "50:21",
+        "line": 227,
+        "section": "50:21｜方法驱动与问题驱动",
+        "status": "retained"
+      },
+      {
+        "timestamp": "50:43",
+        "line": 227,
+        "section": "50:21｜方法驱动与问题驱动",
+        "status": "retained"
+      },
+      {
+        "timestamp": "51:10",
+        "line": 227,
+        "section": "50:21｜方法驱动与问题驱动",
+        "status": "retained"
+      },
+      {
+        "timestamp": "51:34",
+        "line": 227,
+        "section": "50:21｜方法驱动与问题驱动",
+        "status": "retained"
+      },
+      {
+        "timestamp": "52:03",
+        "line": 236,
+        "section": "52:03｜实验调试、交流与开放共享",
+        "status": "retained"
+      },
+      {
+        "timestamp": "52:25",
+        "line": 236,
+        "section": "52:03｜实验调试、交流与开放共享",
+        "status": "retained"
+      },
+      {
+        "timestamp": "53:03",
+        "line": 243,
+        "section": "52:03｜实验调试、交流与开放共享",
+        "status": "retained"
+      },
+      {
+        "timestamp": "53:26",
+        "line": 243,
+        "section": "52:03｜实验调试、交流与开放共享",
+        "status": "retained"
+      },
+      {
+        "timestamp": "53:55",
+        "line": 243,
+        "section": "52:03｜实验调试、交流与开放共享",
+        "status": "retained"
+      },
+      {
+        "timestamp": "54:37",
+        "line": 252,
+        "section": "54:37｜个人经历：从复杂管线到端到端语言控制",
+        "status": "retained"
+      },
+      {
+        "timestamp": "55:03",
+        "line": 252,
+        "section": "54:37｜个人经历：从复杂管线到端到端语言控制",
+        "status": "retained"
+      },
+      {
+        "timestamp": "55:52",
+        "line": 252,
+        "section": "54:37｜个人经历：从复杂管线到端到端语言控制",
+        "status": "retained"
+      },
+      {
+        "timestamp": "56:26",
+        "line": 259,
+        "section": "54:37｜个人经历：从复杂管线到端到端语言控制",
+        "status": "retained"
+      },
+      {
+        "timestamp": "56:55",
+        "line": 259,
+        "section": "54:37｜个人经历：从复杂管线到端到端语言控制",
+        "status": "retained"
+      },
+      {
+        "timestamp": "57:39",
+        "line": 264,
+        "section": "54:37｜个人经历：从复杂管线到端到端语言控制",
+        "status": "retained"
+      },
+      {
+        "timestamp": "58:01",
+        "line": 264,
+        "section": "54:37｜个人经历：从复杂管线到端到端语言控制",
+        "status": "retained"
+      },
+      {
+        "timestamp": "58:26",
+        "line": 264,
+        "section": "54:37｜个人经历：从复杂管线到端到端语言控制",
+        "status": "retained"
+      },
+      {
+        "timestamp": "58:54",
+        "line": 271,
+        "section": "54:37｜个人经历：从复杂管线到端到端语言控制",
+        "status": "retained"
+      },
+      {
+        "timestamp": "59:18",
+        "line": 278,
+        "section": "59:18｜课程结束与后续安排",
+        "status": "retained"
+      },
+      {
+        "timestamp": "59:52",
+        "line": 278,
+        "section": "59:18｜课程结束与后续安排",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:00:31",
+        "line": 278,
+        "section": "59:18｜课程结束与后续安排",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:00:51",
+        "line": 278,
+        "section": "59:18｜课程结束与后续安排",
+        "status": "retained"
+      },
+      {
+        "timestamp": "1:01:23",
+        "line": 278,
+        "section": "59:18｜课程结束与后续安排",
+        "status": "retained"
+      }
+    ]
+  }
+}

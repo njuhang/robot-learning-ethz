@@ -1,0 +1,65 @@
+{
+  "decks": [
+    {
+      "file": "week-01-introduction.pptx",
+      "slides": 44,
+      "sha256": "94c496e68931423bf5637ce0168725faf3d17d6fe4753545935bdcab4b090c29",
+      "passed": true
+    },
+    {
+      "file": "week-02-control-and-mdps.pptx",
+      "slides": 46,
+      "sha256": "4259aa0a6cfe565a1a7b67f23ef9001a1ce73d18bc3d2b0712627dcc3325a0bb",
+      "passed": true
+    },
+    {
+      "file": "week-04-reinforcement-learning-i.pptx",
+      "slides": 45,
+      "sha256": "4fad3c24bb30ce499b78c5285e96e752fa8cc7193fd2b958582ab73a7581bec8",
+      "passed": true
+    },
+    {
+      "file": "week-05-reinforcement-learning-ii.pptx",
+      "slides": 36,
+      "sha256": "301b04f724210e5f86b6eea6595cffcd7cd3bb2b13b8785b6925ae71dc516a2b",
+      "passed": true
+    },
+    {
+      "file": "week-06-generative-models.pptx",
+      "slides": 39,
+      "sha256": "19901e57c882c1a3b56663c0602b84cc7a56f5781e8939ef6fce3555339ced4f",
+      "passed": true
+    },
+    {
+      "file": "week-07-sequence-modeling.pptx",
+      "slides": 39,
+      "sha256": "5ab0b77e38e76da645de3b6d17d8b4c01e2bcd654f05a68bba9cb1bb1cf7da3e",
+      "passed": true
+    },
+    {
+      "file": "week-08-world-models.pptx",
+      "slides": 55,
+      "sha256": "a76f0f925d8444e7f1bed338887113806efbc013525c4da1f642bca5d94a70dc",
+      "passed": true
+    },
+    {
+      "file": "week-09-generalist-policies.pptx",
+      "slides": 59,
+      "sha256": "6cc4682150236ec249675d0fc07a2ca6b316acc7356fe7d056c5b6aaf91b4701",
+      "passed": true
+    },
+    {
+      "file": "week-10-embodied-reasoning.pptx",
+      "slides": 57,
+      "sha256": "7c4c82623dded4c984551ed38750e17be859bd4bded58472a4f7d7d5924a6f4a",
+      "passed": true
+    },
+    {
+      "file": "week-11-frontiers.pptx",
+      "slides": 50,
+      "sha256": "abc141877924790f0d56bb77ded3d9dd3de9cf529fdc73ee9fb9fd02be3089d9",
+      "passed": true
+    }
+  ],
+  "problems": []
+}

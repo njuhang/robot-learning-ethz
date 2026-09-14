@@ -1,0 +1,72 @@
+{
+  "passed": true,
+  "files": [
+    {
+      "file": "lecture-1.md",
+      "sections": 12,
+      "chinese_characters": 7443,
+      "display_equations": 0
+    },
+    {
+      "file": "lecture-2.md",
+      "sections": 13,
+      "chinese_characters": 5619,
+      "display_equations": 23
+    },
+    {
+      "file": "lecture-3.md",
+      "sections": 14,
+      "chinese_characters": 6387,
+      "display_equations": 3
+    },
+    {
+      "file": "lecture-4.md",
+      "sections": 16,
+      "chinese_characters": 5579,
+      "display_equations": 17
+    },
+    {
+      "file": "lecture-5.md",
+      "sections": 16,
+      "chinese_characters": 5097,
+      "display_equations": 23
+    },
+    {
+      "file": "lecture-6.md",
+      "sections": 16,
+      "chinese_characters": 5488,
+      "display_equations": 22
+    },
+    {
+      "file": "lecture-7.md",
+      "sections": 19,
+      "chinese_characters": 6116,
+      "display_equations": 4
+    },
+    {
+      "file": "lecture-8.md",
+      "sections": 18,
+      "chinese_characters": 6777,
+      "display_equations": 4
+    },
+    {
+      "file": "lecture-9.md",
+      "sections": 18,
+      "chinese_characters": 5867,
+      "display_equations": 0
+    },
+    {
+      "file": "lecture-10.md",
+      "sections": 15,
+      "chinese_characters": 5148,
+      "display_equations": 1
+    },
+    {
+      "file": "lecture-11.md",
+      "sections": 20,
+      "chinese_characters": 6655,
+      "display_equations": 0
+    }
+  ],
+  "problems": []
+}
