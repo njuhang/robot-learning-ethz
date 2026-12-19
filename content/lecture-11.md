@@ -1,4 +1,4 @@
-# Lecture 11｜前沿、开放问题与研究方法（Frontiers & Open Problems）
+# Lecture 11｜前沿、开放问题与研究方法（Frontiers & Open Problems；原课第 12 讲）
 
 > 来源：transcription/lecture11.txt；辅助核对：本地 slide-picture/week-11/ 第 1–50 张幻灯片。字幕文件标题为 Lecture 11，开场与课件封面称第 12 讲；按用户文件顺序保存为本套第十一讲。保留开放问题、方法取舍、科研建议与研究经历，时间戳为原字幕起点，未进行音视频听校。讲者的观点、愿景与已验证结果予以区分。
 

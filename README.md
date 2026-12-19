@@ -6,25 +6,25 @@
 
 讲稿以用户提供的英文字幕为主，逐段清理口头语、重复及无意义现场互动，整理成带时间戳的中文结构化讲稿。保留课程讲解、例子、推导、实验条件和实质问答；专有名词保留英文注释。字幕、幻灯片或原始论文冲突时，在文末列出校注，不把猜测当作原话。
 
-没有进行音视频听校；第三讲没有本地幻灯片。后几讲课件／开场编号与字幕标题不同，本仓库按原字幕文件编号 1–11 组织，不代表补录了缺失的课程或嘉宾讲座。
+没有进行音视频听校。Lecture 9–11 按原字幕文件与 YouTube 标题编号 9–11 组织，并统一标注原课课件／开场口述编号（第 10–12 讲），不代表补录了缺失的课程或嘉宾讲座。
 
 ## 课程内容
 
-| Lecture | 中文精校讲稿 | 幻灯片 PPTX | 页数 |
-|---|---|---|---:|
-| 1 | [机器人学习导论](content/lecture-1.md) | [Introduction](pptx/week-01-introduction.pptx) | 44 |
-| 2 | [机器人控制与马尔可夫决策过程](content/lecture-2.md) | [Control and MDPs](pptx/week-02-control-and-mdps.pptx) | 46 |
-| 3 | [模仿学习](content/lecture-3.md) | 无本地幻灯片 | — |
-| 4 | [强化学习 I：价值函数与 Q 学习](content/lecture-4.md) | [Reinforcement Learning I](pptx/week-04-reinforcement-learning-i.pptx) | 45 |
-| 5 | [强化学习 II：策略梯度与演员—评论家](content/lecture-5.md) | [Reinforcement Learning II](pptx/week-05-reinforcement-learning-ii.pptx) | 36 |
-| 6 | [机器人生成模型](content/lecture-6.md) | [Generative Models](pptx/week-06-generative-models.pptx) | 39 |
-| 7 | [序列建模与 Transformer](content/lecture-7.md) | [Sequence Modeling](pptx/week-07-sequence-modeling.pptx) | 39 |
-| 8 | [世界模型](content/lecture-8.md) | [World Models](pptx/week-08-world-models.pptx) | 55 |
-| 9 | [通用机器人策略](content/lecture-9.md) | [Generalist Policies](pptx/week-09-generalist-policies.pptx) | 59 |
-| 10 | [具身推理与测试时计算扩展](content/lecture-10.md) | [Embodied Reasoning](pptx/week-10-embodied-reasoning.pptx) | 57 |
-| 11 | [前沿、开放问题与研究方法](content/lecture-11.md) | [Frontiers](pptx/week-11-frontiers.pptx) | 50 |
+| Lecture | 原课课件／口述 | 中文精校讲稿 | 幻灯片 PPTX | 页数 |
+|---|---|---|---:|---:|
+| 1 | 第 1 讲 | [机器人学习导论](content/lecture-1.md) | [Introduction](pptx/week-01-introduction.pptx) | 44 |
+| 2 | 第 2 讲 | [机器人控制与马尔可夫决策过程](content/lecture-2.md) | [Control and MDPs](pptx/week-02-control-and-mdps.pptx) | 46 |
+| 3 | 第 3 讲 | [模仿学习](content/lecture-3.md) | [Imitation Learning](pptx/week-03-imitation-learning.pptx) | 45 |
+| 4 | 第 4 讲 | [强化学习 I：价值函数与 Q 学习](content/lecture-4.md) | [Reinforcement Learning I](pptx/week-04-reinforcement-learning-i.pptx) | 45 |
+| 5 | 第 5 讲 | [强化学习 II：策略梯度与演员—评论家](content/lecture-5.md) | [Reinforcement Learning II](pptx/week-05-reinforcement-learning-ii.pptx) | 36 |
+| 6 | 第 6 讲 | [机器人生成模型](content/lecture-6.md) | [Generative Models](pptx/week-06-generative-models.pptx) | 39 |
+| 7 | 第 7 讲 | [序列建模与 Transformer](content/lecture-7.md) | [Sequence Modeling](pptx/week-07-sequence-modeling.pptx) | 39 |
+| 8 | 第 8 讲 | [世界模型](content/lecture-8.md) | [World Models](pptx/week-08-world-models.pptx) | 55 |
+| 9 | 第 10 讲 | [通用机器人策略](content/lecture-9.md) | [Generalist Policies](pptx/week-09-generalist-policies.pptx) | 59 |
+| 10 | 第 11 讲 | [具身推理与测试时计算扩展](content/lecture-10.md) | [Embodied Reasoning](pptx/week-10-embodied-reasoning.pptx) | 57 |
+| 11 | 第 12 讲 | [前沿、开放问题与研究方法](content/lecture-11.md) | [Frontiers](pptx/week-11-frontiers.pptx) | 50 |
 
-共 11 份中文讲稿、11 份原字幕、10 个 PPTX、470 页幻灯片。PPTX 每页为一张原图，采用 16:9 版式；文字不是可单独编辑的文本框，可在 PowerPoint / WPS 中删页或调整整图。
+共 11 份中文讲稿、11 份原字幕、11 个 PPTX、515 页幻灯片。PPTX 每页为一张原图，采用 16:9 版式；文字不是可单独编辑的文本框，可在 PowerPoint / WPS 中删页或调整整图。
 
 ## 文件组织
 

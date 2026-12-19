@@ -13,6 +13,12 @@
       "passed": true
     },
     {
+      "file": "week-03-imitation-learning.pptx",
+      "slides": 45,
+      "sha256": "29cb33fd5941beee3ec4e05c3932105b5c55eef552132ecad12d01c1d2ce49a7",
+      "passed": true
+    },
+    {
       "file": "week-04-reinforcement-learning-i.pptx",
       "slides": 45,
       "sha256": "4fad3c24bb30ce499b78c5285e96e752fa8cc7193fd2b958582ab73a7581bec8",

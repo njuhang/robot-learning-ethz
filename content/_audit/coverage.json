@@ -1154,7 +1154,7 @@
     "missing": [],
     "extra": [],
     "duplicated": [],
-    "chars": 10018,
+    "chars": 11964,
     "replacement_characters": 0,
     "math_blocks_even": true,
     "coverage": [
@@ -1292,385 +1292,385 @@
       },
       {
         "timestamp": "13:17",
-        "line": 69,
+        "line": 75,
         "section": "08:48｜行为克隆能否真实工作：汽车与森林无人机",
         "status": "retained"
       },
       {
         "timestamp": "14:09",
-        "line": 69,
+        "line": 75,
         "section": "08:48｜行为克隆能否真实工作：汽车与森林无人机",
         "status": "retained"
       },
       {
         "timestamp": "14:49",
-        "line": 69,
+        "line": 75,
         "section": "08:48｜行为克隆能否真实工作：汽车与森林无人机",
         "status": "retained"
       },
       {
         "timestamp": "15:26",
-        "line": 76,
+        "line": 82,
         "section": "15:26｜行为克隆的误差为什么可能按时域平方增长",
         "status": "retained"
       },
       {
         "timestamp": "15:54",
-        "line": 76,
+        "line": 82,
         "section": "15:26｜行为克隆的误差为什么可能按时域平方增长",
         "status": "retained"
       },
       {
         "timestamp": "16:22",
-        "line": 81,
+        "line": 87,
         "section": "15:26｜行为克隆的误差为什么可能按时域平方增长",
         "status": "retained"
       },
       {
         "timestamp": "16:58",
-        "line": 81,
+        "line": 87,
         "section": "15:26｜行为克隆的误差为什么可能按时域平方增长",
         "status": "retained"
       },
       {
         "timestamp": "17:36",
-        "line": 81,
+        "line": 87,
         "section": "15:26｜行为克隆的误差为什么可能按时域平方增长",
         "status": "retained"
       },
       {
         "timestamp": "18:16",
-        "line": 94,
+        "line": 100,
         "section": "18:16｜DAgger：在策略实际访问的状态上收集专家标注",
         "status": "retained"
       },
       {
         "timestamp": "18:50",
-        "line": 94,
+        "line": 100,
         "section": "18:16｜DAgger：在策略实际访问的状态上收集专家标注",
         "status": "retained"
       },
       {
         "timestamp": "19:30",
-        "line": 94,
+        "line": 100,
         "section": "18:16｜DAgger：在策略实际访问的状态上收集专家标注",
         "status": "retained"
       },
       {
         "timestamp": "20:03",
-        "line": 106,
+        "line": 112,
         "section": "18:16｜DAgger：在策略实际访问的状态上收集专家标注",
         "status": "retained"
       },
       {
         "timestamp": "20:46",
-        "line": 113,
+        "line": 119,
         "section": "20:46｜人类接管与主动请求帮助",
         "status": "retained"
       },
       {
         "timestamp": "21:14",
-        "line": 113,
+        "line": 119,
         "section": "20:46｜人类接管与主动请求帮助",
         "status": "retained"
       },
       {
         "timestamp": "21:48",
-        "line": 113,
+        "line": 119,
         "section": "20:46｜人类接管与主动请求帮助",
         "status": "retained"
       },
       {
         "timestamp": "22:36",
-        "line": 120,
+        "line": 126,
         "section": "20:46｜人类接管与主动请求帮助",
         "status": "retained"
       },
       {
         "timestamp": "23:09",
-        "line": 120,
+        "line": 126,
         "section": "20:46｜人类接管与主动请求帮助",
         "status": "retained"
       },
       {
         "timestamp": "23:58",
-        "line": 120,
+        "line": 126,
         "section": "20:46｜人类接管与主动请求帮助",
         "status": "retained"
       },
       {
         "timestamp": "24:25",
-        "line": 127,
+        "line": 150,
         "section": "20:46｜人类接管与主动请求帮助",
         "status": "retained"
       },
       {
         "timestamp": "25:07",
-        "line": 127,
+        "line": 150,
         "section": "20:46｜人类接管与主动请求帮助",
         "status": "retained"
       },
       {
         "timestamp": "25:28",
-        "line": 134,
+        "line": 157,
         "section": "25:28｜非马尔可夫示范：历史、意图与特权信息",
         "status": "retained"
       },
       {
         "timestamp": "26:12",
-        "line": 134,
+        "line": 157,
         "section": "25:28｜非马尔可夫示范：历史、意图与特权信息",
         "status": "retained"
       },
       {
         "timestamp": "27:04",
-        "line": 134,
+        "line": 157,
         "section": "25:28｜非马尔可夫示范：历史、意图与特权信息",
         "status": "retained"
       },
       {
         "timestamp": "27:36",
-        "line": 141,
+        "line": 164,
         "section": "25:28｜非马尔可夫示范：历史、意图与特权信息",
         "status": "retained"
       },
       {
         "timestamp": "28:02",
-        "line": 141,
+        "line": 164,
         "section": "25:28｜非马尔可夫示范：历史、意图与特权信息",
         "status": "retained"
       },
       {
         "timestamp": "28:25",
-        "line": 141,
+        "line": 164,
         "section": "25:28｜非马尔可夫示范：历史、意图与特权信息",
         "status": "retained"
       },
       {
         "timestamp": "29:07",
-        "line": 148,
+        "line": 171,
         "section": "29:07｜加入历史的代价：因果混淆",
         "status": "retained"
       },
       {
         "timestamp": "29:47",
-        "line": 148,
+        "line": 171,
         "section": "29:07｜加入历史的代价：因果混淆",
         "status": "retained"
       },
       {
         "timestamp": "30:23",
-        "line": 148,
+        "line": 171,
         "section": "29:07｜加入历史的代价：因果混淆",
         "status": "retained"
       },
       {
         "timestamp": "30:47",
-        "line": 153,
+        "line": 176,
         "section": "29:07｜加入历史的代价：因果混淆",
         "status": "retained"
       },
       {
         "timestamp": "31:11",
-        "line": 153,
+        "line": 176,
         "section": "29:07｜加入历史的代价：因果混淆",
         "status": "retained"
       },
       {
         "timestamp": "31:38",
-        "line": 153,
+        "line": 176,
         "section": "29:07｜加入历史的代价：因果混淆",
         "status": "retained"
       },
       {
         "timestamp": "32:24",
-        "line": 162,
+        "line": 185,
         "section": "32:24｜多模态行为与均方误差的平均化问题",
         "status": "retained"
       },
       {
         "timestamp": "32:58",
-        "line": 162,
+        "line": 185,
         "section": "32:24｜多模态行为与均方误差的平均化问题",
         "status": "retained"
       },
       {
         "timestamp": "33:33",
-        "line": 169,
+        "line": 192,
         "section": "32:24｜多模态行为与均方误差的平均化问题",
         "status": "retained"
       },
       {
         "timestamp": "34:06",
-        "line": 169,
+        "line": 192,
         "section": "32:24｜多模态行为与均方误差的平均化问题",
         "status": "retained"
       },
       {
         "timestamp": "34:34",
-        "line": 176,
+        "line": 199,
         "section": "34:34｜表示多模态动作的四类工具",
         "status": "retained"
       },
       {
         "timestamp": "34:58",
-        "line": 176,
+        "line": 199,
         "section": "34:34｜表示多模态动作的四类工具",
         "status": "retained"
       },
       {
         "timestamp": "35:35",
-        "line": 181,
+        "line": 204,
         "section": "34:34｜表示多模态动作的四类工具",
         "status": "retained"
       },
       {
         "timestamp": "36:10",
-        "line": 181,
+        "line": 204,
         "section": "34:34｜表示多模态动作的四类工具",
         "status": "retained"
       },
       {
         "timestamp": "37:00",
-        "line": 181,
+        "line": 204,
         "section": "34:34｜表示多模态动作的四类工具",
         "status": "retained"
       },
       {
         "timestamp": "37:28",
-        "line": 192,
+        "line": 215,
         "section": "34:34｜表示多模态动作的四类工具",
         "status": "retained"
       },
       {
         "timestamp": "38:13",
-        "line": 192,
+        "line": 215,
         "section": "34:34｜表示多模态动作的四类工具",
         "status": "retained"
       },
       {
         "timestamp": "38:39",
-        "line": 192,
+        "line": 215,
         "section": "34:34｜表示多模态动作的四类工具",
         "status": "retained"
       },
       {
         "timestamp": "39:04",
-        "line": 192,
+        "line": 215,
         "section": "34:34｜表示多模态动作的四类工具",
         "status": "retained"
       },
       {
         "timestamp": "39:42",
-        "line": 199,
+        "line": 222,
         "section": "34:34｜表示多模态动作的四类工具",
         "status": "retained"
       },
       {
         "timestamp": "40:04",
-        "line": 199,
+        "line": 222,
         "section": "34:34｜表示多模态动作的四类工具",
         "status": "retained"
       },
       {
         "timestamp": "40:30",
-        "line": 206,
+        "line": 229,
         "section": "40:30｜潜在意图、任务条件与目标到达",
         "status": "retained"
       },
       {
         "timestamp": "41:10",
-        "line": 206,
+        "line": 229,
         "section": "40:30｜潜在意图、任务条件与目标到达",
         "status": "retained"
       },
       {
         "timestamp": "41:42",
-        "line": 206,
+        "line": 229,
         "section": "40:30｜潜在意图、任务条件与目标到达",
         "status": "retained"
       },
       {
         "timestamp": "42:13",
-        "line": 213,
+        "line": 236,
         "section": "40:30｜潜在意图、任务条件与目标到达",
         "status": "retained"
       },
       {
         "timestamp": "42:46",
-        "line": 213,
+        "line": 236,
         "section": "40:30｜潜在意图、任务条件与目标到达",
         "status": "retained"
       },
       {
         "timestamp": "43:09",
-        "line": 213,
+        "line": 236,
         "section": "40:30｜潜在意图、任务条件与目标到达",
         "status": "retained"
       },
       {
         "timestamp": "43:33",
-        "line": 222,
+        "line": 245,
         "section": "43:33｜从自由玩耍数据中学习潜在计划",
         "status": "retained"
       },
       {
         "timestamp": "44:14",
-        "line": 222,
+        "line": 245,
         "section": "43:33｜从自由玩耍数据中学习潜在计划",
         "status": "retained"
       },
       {
         "timestamp": "44:37",
-        "line": 222,
+        "line": 245,
         "section": "43:33｜从自由玩耍数据中学习潜在计划",
         "status": "retained"
       },
       {
         "timestamp": "45:00",
-        "line": 229,
+        "line": 252,
         "section": "43:33｜从自由玩耍数据中学习潜在计划",
         "status": "retained"
       },
       {
         "timestamp": "45:23",
-        "line": 229,
+        "line": 252,
         "section": "43:33｜从自由玩耍数据中学习潜在计划",
         "status": "retained"
       },
       {
         "timestamp": "45:58",
-        "line": 239,
+        "line": 262,
         "section": "43:33｜从自由玩耍数据中学习潜在计划",
         "status": "retained"
       },
       {
         "timestamp": "46:42",
-        "line": 246,
+        "line": 269,
         "section": "46:42｜语言目标与变分训练目标",
         "status": "retained"
       },
       {
         "timestamp": "47:21",
-        "line": 249,
+        "line": 272,
         "section": "46:42｜语言目标与变分训练目标",
         "status": "retained"
       },
       {
         "timestamp": "48:12",
-        "line": 249,
+        "line": 272,
         "section": "46:42｜语言目标与变分训练目标",
         "status": "retained"
       },
       {
         "timestamp": "49:07",
-        "line": 256,
+        "line": 289,
         "section": "46:42｜语言目标与变分训练目标",
         "status": "retained"
       },
       {
         "timestamp": "49:53",
-        "line": 256,
+        "line": 289,
         "section": "46:42｜语言目标与变分训练目标",
         "status": "retained"
       }
@@ -4574,7 +4574,7 @@
     "missing": [],
     "extra": [],
     "duplicated": [],
-    "chars": 9934,
+    "chars": 9943,
     "replacement_characters": 0,
     "math_blocks_even": true,
     "coverage": [
@@ -5315,7 +5315,7 @@
     "missing": [],
     "extra": [],
     "duplicated": [],
-    "chars": 8569,
+    "chars": 8578,
     "replacement_characters": 0,
     "math_blocks_even": true,
     "coverage": [
@@ -5834,7 +5834,7 @@
     "missing": [],
     "extra": [],
     "duplicated": [],
-    "chars": 10326,
+    "chars": 10335,
     "replacement_characters": 0,
     "math_blocks_even": true,
     "coverage": [

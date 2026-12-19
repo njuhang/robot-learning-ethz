@@ -1,4 +1,4 @@
-# Lecture 9｜通用机器人策略（Generalist Robot Policies）
+# Lecture 9｜通用机器人策略（Generalist Robot Policies；原课第 10 讲）
 
 > 来源：transcription/lecture9.txt；辅助核对：本地 slide-picture/week-09/ 第 1–59 张幻灯片。保留课程顺序、实验背景、训练经验及评估边界。时间戳为原字幕起点，未进行音视频听校。幻灯片封面标 Lecture 10，与字幕编号不一致；本稿按字幕文件与课程主题采用 Lecture 9，其余校注见文末。
 

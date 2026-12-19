@@ -1,4 +1,4 @@
-# Lecture 10｜具身推理与测试时计算扩展（Embodied Reasoning and Test-time Scaling）
+# Lecture 10｜具身推理与测试时计算扩展（Embodied Reasoning and Test-time Scaling；原课第 11 讲）
 
 > 来源：transcription/lecture10.txt；辅助核对：本地 slide-picture/week-10/ 第 1–57 张幻灯片及文末原论文。字幕标题为 Lecture 10，但开场与课件封面称 Lecture 11；本稿按用户字幕文件编号保存。按原顺序保留实验、假设与局限，时间戳为字幕起点，未进行音视频听校。
 
